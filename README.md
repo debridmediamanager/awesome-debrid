@@ -475,7 +475,7 @@ Deploy on any VPS to run your own cloud torrent service. Free (open source) — 
 - [zurg](https://zurg.debridmediamanager.com/) - Every debrid account and Usenet in one folder that Plex, Jellyfin, Emby and Infuse read like a normal drive. Mount it with rclone. The [public release](https://github.com/debridmediamanager/zurg-public) is Real-Debrid only. Nightlies with every supported debrid service and Usenet are for sponsors.
 
 ## Content Managers
-- [Debrid Media Manager](https://debridmediamanager.com/) - Find movies and shows and keep them in your debrid library. RD/AD/TB/PM/OC/DL. Share libraries as [hashlists](https://hashlists.debridmediamanager.com/).
+- [Debrid Media Manager](https://debridmediamanager.com/) - Find movies and shows and keep them in your debrid library. RD/AD/TB/PM/OC/DL. Share libraries as [hashlists](https://hashlists.debridmediamanager.com/). Free to use. Sponsors also get [Torznab](https://debridmediamanager.com/torznab) and [Newznab](https://debridmediamanager.com/newznab) feeds for Sonarr, Radarr and Prowlarr.
 - [Unchained](https://github.com/LivingWithHippos/unchained-android) - (649★) Android app for RD: torrents and magnets, hoster links, streaming to mpv/VLC, search plugins. On F-Droid and Google Play.
 - [TorBox Manager](https://github.com/jittarao/torbox-app) - (187★) Web UI alternative for TorBox. Batch-add torrents, magnets, hoster links and NZBs; pick files across torrents.
 - [atba](https://github.com/93Pd9s8Jt/atba) - (183★) Android client for TorBox with streaming. Android TV support is partial.
