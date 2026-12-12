@@ -418,6 +418,7 @@ Deploy on any VPS to run your own cloud torrent service. Free (open source) — 
 - [Umbrella](https://github.com/umbrellaplug/umbrellaplug.github.io) - (290★) Actively updated (6.7.99, Oct 2026). Supports RD, AD, PM, Offcloud, TorBox, EasyDebrid, Easynews.
 - [POV](https://github.com/kodifitzwell/repo) - Fen fork. No external scraper needed; can pull sources from AIOStreams. Supports RD, AD, PM, Offcloud, TorBox, Easynews.
 - [FenLight+](https://github.com/thejason40/FenLightPlus) - (46★) Maintained fork of FenLight, whose original was discontinued in May 2026. Supports RD, AD, PM, Offcloud, TorBox, EasyDebrid, Easynews. Tikipeter's own [Fen 4](https://tikipeter.github.io/) now only plays your PM, Offcloud, TorBox and Easynews clouds.
+- [Fen Light Tinkerer fork](https://github.com/wggriffiths/KodiPortable) - Unofficial Windows portable Kodi build with a Fen Light fork and CocoScrapers. Supports RD, PM, AD.
 - [Red Light](https://github.com/The-Red-Wizard/TheRedWizard) - (57★) Another FenLight fork, by The Red Wizard.
 - [Jacktook](https://github.com/Sam-Max/plugin.video.jacktook) - (128★) Aggregates Stremio addons, Jackett/Prowlarr, Easynews and debrid. Supports RD, AD, PM, Offcloud, TorBox.
 - [Comet](https://github.com/g0ldyy/comet/tree/main/kodi) - Official Kodi addon for a Comet instance. Same debrid support as the Stremio addon.
