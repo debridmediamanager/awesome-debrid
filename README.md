@@ -508,7 +508,7 @@ Deploy on any VPS to run your own cloud torrent service. Free (open source) — 
 - [wako](https://www.wako.app/) - iPhone, iPad, Mac, Android, Android TV. Tracks what you watch and plays your sources in one tap. Free download, 7-day trial.
 - [PlayTorrio](https://playtorrio.pages.dev/) - Windows, Android/Fire TV, macOS, Linux, iOS. Stremio addons, IPTV, manga, music. Supports RD, AllDebrid, Premiumize, TorBox.
 - [DebridStream](https://debridstream.com/) - Android TV, Fire TV, mobile. Netflix-like. Built-in debrid manager, addon support, profiles. Free tier + Pro subscription. r/Debrid_Stream_App.
-- [MIRA Player](https://miraplayer.tv) - Android TV, Google TV, phone and browser. Download the app, paste a debrid API key, one-click Play. Zero self-hosting, zero server setup, zero addon-hunting.
+- [MIRA Player](https://miraplayer.tv) - Android, Android TV, Apple TV, Mac and web. Plays IPTV, Stremio addons and your RD, TorBox, AllDebrid, Premiumize or Debrid-Link library. Closed source. Paid: $20/year or $99 lifetime.
 - [Odin](https://github.com/ad-on-is/odin-server) - (171★) Self-hosted FOSS. Jackett+RD. Server + [Android TV app](https://github.com/ad-on-is/odin-tv). Both repos archived.
 - [Debrid Vault](https://debridvault.elfhosted.com/) - Web. Manages music, movies/shows, games, audiobooks, books and comics with TorBox or RD. Playlists, Last.fm, live lyrics.
 - [Eclipse](https://eclipsemusic.app/) - Music player for iOS, macOS, Android, Android TV, Windows and web. Streams from TorBox through its Nebula addon.
