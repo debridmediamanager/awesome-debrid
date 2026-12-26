@@ -337,106 +337,106 @@ Run your own cloud torrent service on a VPS or at home. Most are open source; ch
 - [AIOSources](https://github.com/theo-bnts/aiosources) - (17★) Self-hosted local indexer: imports catalogs from your own Torznab, UNIT3D and other sources into PostgreSQL, matches them against offline metadata mirrors, and serves Torznab, Stremio and AIOStreams connections, with downloads through RD, AD, TorBox, PM, DL and Deepbrid. Docker.
 
 ## Stremio Addons
-- [AIOStreams](https://github.com/Viren070/AIOStreams) - (3,096★) Puts your Stremio addons, debrid services and Usenet into one filtered, sorted list. Built-in scrapers, add any addon by URL, proxying via its own proxy, MediaFlow Proxy or StremThru. 17 services: RD, AD, PM, DL, TorBox, Torrin, Offcloud, put.io, EasyDebrid, Debrider, PikPak, Seedr, plus Easynews, NzbDAV, AltMount, NNTP and StremThru Newz for Usenet.
-- [Torrentio](https://torrentio.strem.fun/) - The most-used torrent scraper addon (scraper code: [torrentio-scraper](https://github.com/TheBeastLT/torrentio-scraper), 1,341★). Free public instance. Supports RD, PM, AD, DL, EasyDebrid, Offcloud, TorBox, put.io, High-Way. The free instance goes down under load; since May 2026 Real-Debrid refuses many cached releases by filename, so Torrentio with RD shows fewer results than with TorBox or AllDebrid.
-- [Comet](https://github.com/g0ldyy/comet) - (1,136★) Fast torrent/debrid search addon. Self-hostable, proxies debrid streams so one account works from several IPs, also ships a Kodi addon and a Torznab API. Supports RD, AD, PM, TorBox, DL, Debrider, EasyDebrid, Offcloud, PikPak. Usenet support is on a development branch, not in the release.
-- [MediaFusion](https://github.com/mhdzumair/MediaFusion) - (964★) Torrent + debrid addon for movies, series, live TV and sports. Works in Stremio, Kodi and the browser. Available via ElfHosted or self-hosted. Supports RD, AD, PM, DL, TorBox, Offcloud, PikPak, Seedr, Torrin, EasyDebrid, StremThru and P2P.
-- [StremThru](https://github.com/MunifTanjim/stremthru) - (560★) Self-hosted companion: one API for 10 debrid services (RD, AD, PM, DL, TorBox, Offcloud, PikPak, EasyDebrid, Debrider, Torrin), content proxy, and built-in Store, Wrap, Torz, Newz (Usenet) and List addons.
+- [AIOStreams](https://github.com/Viren070/AIOStreams) - (3,554★) Puts your Stremio addons, debrid services and Usenet into one filtered, sorted list. Built-in scrapers, add any addon by URL, proxying via its own proxy, MediaFlow Proxy or StremThru. 19 services: RD, AD, PM, DL, TorBox, Torrin, Offcloud, put.io, EasyDebrid, Debrider, PikPak, Seedr, plus Easynews, NzbDAV, AltMount, NNTP and StremThru Newz for Usenet, your own qBittorrent, and AIOStreams' own Usenet and torrent engines.
+- [Torrentio](https://torrentio.strem.fun/) - The most-used torrent scraper addon (addon code: [torrentio-scraper](https://github.com/TheBeastLT/torrentio-scraper), 1,386★). Free public instance. Supports RD, PM, AD, DL, EasyDebrid, Offcloud, TorBox, put.io, High-Way. Since May 2026 Real-Debrid refuses some releases by filename, so those don't play through Torrentio with RD.
+- [Comet](https://github.com/g0ldyy/comet) - (1,193★) Fast torrent/debrid search addon. Self-hostable, proxies debrid streams so one account works from several IPs, also ships a Kodi addon and a Torznab API. Supports RD, AD, PM, TorBox, DL, Debrider, EasyDebrid, Offcloud, PikPak. Usenet support is on a development branch, not in the release.
+- [MediaFusion](https://github.com/mhdzumair/MediaFusion) - (992★) Torrent + debrid addon for movies, series, live TV and sports. Works in Stremio, Kodi and the browser. Available via ElfHosted or self-hosted. Supports RD, AD, PM, DL, TorBox, Offcloud, PikPak, Seedr, Torrin, EasyDebrid, Debrider, High-Way, Easynews, StremThru and P2P.
+- [StremThru](https://github.com/MunifTanjim/stremthru) - (582★) Self-hosted companion: one API for 10 debrid services (RD, AD, PM, DL, TorBox, Offcloud, PikPak, EasyDebrid, Debrider, Torrin), content proxy, and built-in Store, Wrap, Torz, Newz (Usenet) and List addons.
 - [StremThru Torz](https://stremthru.13377001.xyz/stremio/torz/configure) - Torrent addon built on StremThru's crowdsourced hash database. Works with any StremThru-supported debrid.
 - [TorrentsDB](https://torrentsdb.com/) - Torrentio-style scraper addon with 23 sources. Supports RD, PM, AD, TorBox, EasyDebrid, Debrider, put.io, DL, Offcloud.
-- [Sootio](https://github.com/sooti/sootio-stremio-addon) - (157★) Searches your debrid services for cached torrents and ranks the best quality first. Also Newznab + SABnzbd Usenet and Easynews. Supports RD, AD, TorBox, PM, Offcloud, DL, Debrider.
-- [Meteor](https://stremio-addons.net/addons/meteor-midnightignite) - Hosted torrent addon with franchise-aware matching, run by MidnightIgnite. No public source. Supports RD, AD, TorBox, PM, DL, Debrider, EasyDebrid, Offcloud; Usenet results with TorBox Pro.
-- [Peerflix](https://peerflix.mov/) - Spanish and English links. Hosted. Supports RD, PM, AD, DL, Offcloud, put.io, TorBox.
-- [Debridio](https://debridio.com) - Paid addon bundle (scraper, catalogs, live TV). $9.99/year or $79.99 lifetime. Works with RD, AD, DL, PM, TorBox, EasyDebrid, Debrider. Not a debrid service itself.
-- [Orion](https://orionoid.com) - Community index of torrent, Usenet and hoster links; free and premium accounts (free accounts get debrid resolving throttled at peak times). [Stremio addon](https://github.com/gorlev/orion-stremio-addon) (99★, unmaintained since 2023, still online) plays cached links via RD, AD, DL, PM, Offcloud.
-- [Magnetio](https://github.com/peterdsp/Magnetio) - (49★) Self-hosted torrent addon with 22+ providers. Supports RD, PM, AD, DL, EasyDebrid, Offcloud, TorBox, put.io.
+- [Sootio](https://github.com/sooti/sootio-stremio-addon) - (166★) Searches your debrid services for cached torrents and ranks the best quality first. Also Newznab + SABnzbd Usenet and Easynews. Supports RD, AD, TorBox, PM, Offcloud, DL, Debrider.
+- [Meteor](https://stremio-addons.net/addons/meteor-midnightignite) - Hosted torrent addon with franchise-aware matching, run by MidnightIgnite. No public source. Supports RD, AD, TorBox, PM, DL, Debrider, EasyDebrid, Offcloud, PikPak, Torrin.
+- [Peerflix](https://addon.peerflix.mov/configure) - Spanish and English links. Hosted. Supports RD, PM, AD, DL, Offcloud, put.io, TorBox.
+- [Debridio](https://debridio.com) - Paid addon bundle (scraper, catalogs). Closed to new users (Dec 2026): no sign-ups, yearly accounts stop when they expire, lifetime accounts keep working. Works with RD, AD, DL, PM, TorBox, EasyDebrid, Debrider. Not a debrid service itself.
+- [Orion](https://orionoid.com) - Community index of torrent, Usenet and hoster links; free and premium accounts (free accounts get debrid resolving throttled at peak times). [Stremio addon](https://github.com/gorlev/orion-stremio-addon) (101★, unmaintained since 2023, still online) plays cached links via RD, AD, DL, PM, Offcloud.
+- [Magnetio](https://github.com/peterdsp/Magnetio) - (60★) Self-hosted torrent addon with 22+ providers. Supports RD, PM, AD, DL, EasyDebrid, Offcloud, TorBox, put.io, Seedr.
 - [Intelligent Debrid Search](https://github.com/NepiRaw/Stremio-IntellDebridSearch) - (31★) Shows what is already in your debrid cloud as streams, matched to the title. Supports AD, RD, PM, TorBox (incl. Usenet downloads), DL.
-- [Debrid Search](https://github.com/MrMonkey42/stremio-addon-debrid-search) - (156★) Shows downloads and torrents already in your debrid cloud. Supports RD, AD, PM, TorBox, DL. Unmaintained since 2024.
+- [Debrid Search](https://github.com/MrMonkey42/stremio-addon-debrid-search) - (157★) Shows downloads and torrents already in your debrid cloud. Supports RD, AD, PM, TorBox, DL. Unmaintained since 2024.
 - [Jackettio](https://github.com/arvida42/jackettio) - (130★) Resolves streams using your Jackett indexers (incl. private trackers) + debrid. Supports RD, AD, PM, DL. Unmaintained since 2024.
-- [Deflix](https://github.com/doingodswork/deflix-stremio) - (197★) Multiple sources, Go-based. Supports RD, AD, PM. Unmaintained since 2023.
-- [Usenet-Ultimate](https://github.com/DSmart33/Usenet-Ultimate) - (174★) Self-hosted Usenet addon: searches Newznab indexers, Prowlarr or NZBHydra2 and streams through NzbDAV or Easynews. Also hosted by ElfHosted.
-- [UsenetStreamer](https://github.com/Sanket9225/UsenetStreamer) - (396★) Streams NZBs into Stremio: searches Prowlarr/NZBHydra2 (plus built-in Easynews) and plays through NzbDAV.
-- [StreamNZB](https://github.com/Gaisberg/streamnzb) - (89★) Self-hosted Usenet streaming: one place for providers and indexers, serves a full Stremio addon plus a Newznab API, Jellyfin endpoint and NNTP proxy. Also hosted by ElfHosted.
-- [Frenchio](https://github.com/aymene69/frenchio) - (90★) French private trackers (UNIT3D, YGG, ABNormal, C411, Torr9). Supports AD, TorBox, DL, RD, plus qBittorrent for uncached torrents.
-- [YARR!](https://github.com/spookyhost1/yarr-stremio) - (47★) 60+ torrent sources plus Prowlarr/Jackett. Supports RD, PM, AD, DL, TorBox, PikPak.
+- [Deflix](https://github.com/doingodswork/deflix-stremio) - (200★) Multiple sources, Go-based. Supports RD, AD, PM. Unmaintained since 2021, and installs of the hosted addon are disabled.
+- [Usenet-Ultimate](https://github.com/DSmart33/Usenet-Ultimate) - (182★) Self-hosted Usenet addon: searches Newznab indexers, Prowlarr or NZBHydra2 and streams through NzbDAV or Easynews. Also hosted by ElfHosted.
+- [UsenetStreamer](https://github.com/Sanket9225/UsenetStreamer) - (398★) Streams NZBs into Stremio: searches Prowlarr/NZBHydra2 (plus built-in Easynews) and plays through NzbDAV.
+- [StreamNZB](https://github.com/Gaisberg/streamnzb) - (98★) Self-hosted Usenet streaming: one place for providers and indexers, serves a full Stremio addon plus a Newznab API, Jellyfin endpoint and NNTP proxy. Also hosted by ElfHosted.
+- [Frenchio](https://github.com/aymene69/frenchio) - (94★) French sources: UNIT3D-based trackers, ABNormal, C411, Torr9 and a YGG search relay. Supports AD, TorBox, DL, RD, plus qBittorrent for uncached torrents.
+- [YARR!](https://github.com/spookyhost1/yarr-stremio) - (48★) 60+ torrent sources plus Prowlarr/Jackett. Supports RD, PM, AD, DL, TorBox, PikPak.
 - [StreamFusion](https://github.com/Telkaoss/stream-fusion) - (20★) French-optimized. French indexers, Jackett, Zilean. Supports RD, AD, PM, TorBox, EasyDebrid, DL, Offcloud, PikPak. A separate rewrite ships as [Stream Fusion Reborn](https://hub.docker.com/r/limedrive/stream-fusion-reborn) (Docker only).
-- [Barestreams](https://github.com/nanstate/barestreams) - (42★) Lightweight addon returning normalized P2P torrent streams from public sources. No debrid.
-- [AutoStream](https://github.com/keypop3750/AutoStream) - (28★) Picks the best stream for you instead of a long list. Supports AD, RD, PM, TorBox, Offcloud.
-- [Davio](https://github.com/arvida42/davio) - (37★) Self-hosted addon that resolves streams from any WebDAV server. By the Jackettio dev. Unmaintained since 2024.
+- [Barestreams](https://github.com/nanstate/barestreams) - (40★) Lightweight addon returning normalized P2P torrent streams from public sources. No debrid.
+- [AutoStream](https://github.com/keypop3750/AutoStream) - (28★) Picks the best stream for you instead of a long list. Supports AD, RD, PM, TorBox, Offcloud, DL, EasyDebrid, put.io.
+- [Davio](https://github.com/arvida42/davio) - (38★) Self-hosted addon that resolves streams from any WebDAV server. By the Jackettio dev. Unmaintained since 2024.
 - [Annatar](https://github.com/g0ldyy/annatar) - (105★) Fast Jackett fanout with caching. Supports RD, AD, PM, DL. Unmaintained since 2024.
-- [Knightcrawler](https://github.com/knightcrawler-stremio/knightcrawler) - (407★) Self-hostable Torrentio fork. Supports RD, AD, PM, DL, Offcloud, put.io. Unmaintained since 2024; the ElfHosted instance is retired.
-- [Comet Uncached](https://github.com/Zaarrg/comet-uncached) - (20★) Comet fork that also shows uncached results. Archived (Feb 2025).
-- [TorrentClaw](https://torrentclaw.com/stremio) - Torrent search engine with a Stremio addon that scores each release 0-100 and checks it against the real file. Free: 15 streams per title, no account. PRO (`$3.99/mo`, `$69.90` lifetime) adds 50 streams, subtitles and Torznab. Works without debrid; uses RD, AD, TorBox or PM when you add a key. No public source.
-- [Cauldron](https://github.com/wizaarddlabs/cauldron) - (24★) Self-hosted torrent + debrid search addon that also exposes a REST API. Supports RD, AD, PM, TorBox, Torrin, Offcloud.
-- [Easynews+](https://github.com/sleeyax/stremio-easynews-addon) - (76★) Open-source Easynews addon with a search catalog; public instance or self-hosted. Needs an Easynews account. Fork with custom titles: [Easynews++](https://github.com/panteLx/easynews-plus-plus) (99★).
-- [Stremio NZB Addon](https://github.com/sleeyax/stremio-nzb-addon) - (33★) Self-hosted Usenet addon: searches your own indexers or NZBHydra2 and hands Stremio's built-in Usenet player your NNTP servers. No WebDAV server needed.
-- [Stremio Jackett](https://github.com/aymene69/stremio-jackett) - (303★) Self-hosted addon that searches your own Jackett server. Optional RD, AD, PM or TorBox. Last update Dec 2025.
+- [Knightcrawler](https://github.com/knightcrawler-stremio/knightcrawler) - (408★) Self-hostable Torrentio fork. Supports RD, AD, PM, DL, Offcloud, put.io. Unmaintained since 2024; the ElfHosted instance is retired.
+- [Comet Uncached](https://github.com/Zaarrg/comet-uncached) - (20★) Comet fork that also shows uncached results. Archived (Nov 2025).
+- [TorrentClaw](https://torrentclaw.com/stremio) - Torrent search engine with a Stremio addon that scores each release 0-100 and checks it against the real file. Free: 15 streams per title, no account. PRO (`$3.99/mo`, `$79.90` lifetime, rising as it sells) raises that to 50 and adds subtitles and Torznab. Works without debrid; uses RD, AD, TorBox, PM or EasyDebrid when you add a key. No public source.
+- [Cauldron](https://github.com/wizaarddlabs/cauldron) - (71★) Self-hosted torrent + debrid search addon that also exposes a REST API. Supports RD, AD, PM, TorBox, Torrin, Offcloud.
+- [Easynews+](https://github.com/sleeyax/stremio-easynews-addon) - (78★) Open-source Easynews addon with a search catalog; public instance or self-hosted. Needs an Easynews account. Fork with custom titles, discontinued June 2025: [Easynews++](https://github.com/panteLx/easynews-plus-plus) (108★).
+- [Stremio NZB Addon](https://github.com/sleeyax/stremio-nzb-addon) - (36★) Self-hosted Usenet addon: searches your own indexers or NZBHydra2 and hands Stremio's built-in Usenet player your NNTP servers. No WebDAV server needed.
+- [Stremio Jackett](https://github.com/aymene69/stremio-jackett) - (305★) Self-hosted addon that searches your own Jackett server. Optional RD, AD, PM or TorBox. Last update Dec 2025.
 
 ### Stremio Addons — Regional & Niche
-- [MammaMia](https://github.com/UrloMythus/MammaMia) - (163★) Italian. Direct HTTPS streams (no debrid).
-- [stremio-ncore](https://github.com/detarkende/stremio-ncore-addon) - (142★) Hungarian. Self-hosted, streams from the nCore private tracker.
-- [IlCorsaroViola](https://icv.stremio-italia.eu/) - Italian. UIndex, CorsaroNero, Knaben and Jackettio, with or without RD, TorBox, AD.
-- [GuIndex](https://github.com/GuickerZ/guindex) - (24★) Brazilian. RD/TorBox.
-- [BRASIL-RD-ADDON](https://github.com/onikopolar/BRASIL-RD-ADDON) - (44★) Brazilian. TorBox.
+- [MammaMia](https://github.com/UrloMythus/MammaMia) - (169★) Italian. Direct HTTPS streams (no debrid).
+- [stremio-ncore](https://github.com/detarkende/stremio-ncore-addon) - (145★) Hungarian. Self-hosted, streams from the nCore private tracker.
+- [IlCorsaroViola](https://icv.stremio-italia.eu/) - Italian. Knaben, TorrentGalaxy, TPB, YTS, EZTV and your own Jackett (CorsaroNero and UIndex marked disabled, Dec 2026), with or without RD, TorBox, AD.
+- [GuIndex](https://github.com/GuickerZ/guindex) - (26★) Brazilian. RD/TorBox. Self-host it: the public instance is paused (Dec 2026).
+- [BRASIL-RD-ADDON](https://github.com/onikopolar/BRASIL-RD-ADDON) - (51★) Brazilian. TorBox.
 - [DubLuck](https://github.com/zLuckKing/DubLuck) - (1★) Brazilian Portuguese dubbed content. RD, AD, PM, DL.
-- [Amatsu](https://github.com/mralanbourne/Amatsu) - (17★) Anime and live action from Nyaa. RD/TorBox or P2P. Archived (Apr 2026).
-- [AniScraper](https://github.com/vanomarb/aniscraper-stremio-addon) - (21★) Anime from Nyaa, AnimeTosho, AniRena, TsukiHime. RD or P2P.
-- [Yukistreams](https://github.com/kunolabs/yukistreams-addon) - (29★) Anime and Asian drama plus movies and series. Optional RD/TorBox.
-- [YggPocket](https://github.com/Telkaoss/YggPocket) - (4★) French (YggTorrent). Runs natively on Android via Termux. RD, AD, DL, PM direct; PikPak, TorBox, EasyDebrid, Offcloud via StremThru.
-- [TamilStream](https://github.com/koddamani1/tamilstream-addon) - (2★) Tamil movies and series. TorBox.
-- [NoTorrent](https://stremio-addons.net/addons/notorrent) - Direct streams (no torrent/debrid). 25K+ movies and series from major streaming platforms, English and Spanish.
+- [Amatsu](https://github.com/mralanbourne/Amatsu) - (16★) Anime and live action from Nyaa. RD/TorBox or P2P. Archived (May 2026).
+- [AniScraper](https://github.com/vanomarb/aniscraper-stremio-addon) - (26★) Anime from Nyaa, AnimeTosho, AniRena, TsukiHime. RD, AD, TorBox, PM, DL or P2P.
+- [Yukistreams](https://github.com/kunolabs/yukistreams-addon) - (32★) Anime and Asian drama plus movies and series. Optional RD/TorBox (AD, PM, DL and PikPak experimental). Hosted, closed source.
+- [YggPocket](https://github.com/Telkaoss/YggPocket) - (4★) French (YggTorrent). Runs natively on Android via Termux. RD, AD, DL, PM direct; PikPak, TorBox, EasyDebrid, Offcloud via StremThru. Not working out of the box (Dec 2026): YggTorrent closed in March and the yggflix.fr API it searches no longer resolves.
+- [TamilStream](https://github.com/koddamani1/tamilstream-addon) - (3★) Tamil movies and series. TorBox.
+- [NoTorrent](https://stremio-addons.net/addons/notorrent) - Direct streams (no torrent/debrid). 25K+ movies, plus series from the major streaming platforms, in English and Spanish.
 - [HdHub](https://stremio-addons.net/addons/hdhub) - HTTP streams from HdHub, with optional TorBox streams.
-- [Formulio](https://stremio-addons.net/addons/formulio) - F1 and MotoGP replays. Debrid via StremThru.
+- [Formulio](https://stremio-addons.net/addons/formulio) - F1 and MotoGP replays. Supports TorBox, PM, AD, RD, with P2P as backup.
 - [StremVerse](https://stremio-addons.net/addons/stremverse) - Live sports events, replays and highlights.
-- [Yomi](https://github.com/mralanbourne/Yomi) - (15★) Adult (Sukebei). RD/TorBox or P2P. Archived (Apr 2026).
+- [Yomi](https://github.com/mralanbourne/Yomi) - (15★) Adult (Sukebei). RD/TorBox or P2P. Archived (May 2026).
 - ~~[Leviathan](https://github.com/semiBE/stremio-leviathan-addon)~~ - Italian. RD/AD/TorBox. ⚠️ Dead (Nov 2026). Original repo and hosted instance (leviathanaddon.dpdns.org) are gone; a 4★ copy remains.
-- ~~[Stremify](https://github.com/stremify/stremify)~~ - (99★) Multi-language HTTP sources. ⚠️ Dead (Nov 2026). Repo archived May 2025; the ElfHosted instance now redirects to the store.
+- ~~[Stremify](https://github.com/stremify/stremify)~~ - (99★) Multi-language HTTP sources. ⚠️ Dead (Nov 2026). Last commit May 2025, repo archived Oct 2026; the ElfHosted instance now redirects to its addons guide.
 
 ### Stremio Utility Addons
-- [AIOMetadata](https://github.com/cedya77/aiometadata) - (558★) Metadata addon: pick TMDB, TVDB, TVMaze, MyAnimeList, IMDb or Fanart.tv per type. Hosted by ElfHosted and others.
-- [AIOManager](https://github.com/Sonicx161/AIOManager) - (365★) Manage addons across several Stremio accounts, sync between devices, failover rules.
-- [AIOLists](https://github.com/SebastianMorel/AIOLists) - (179★) MDBList and Trakt list management. ElfHosted retired its instance; others remain.
-- [SEL Filtering and Sorting](https://github.com/Tam-Taro/SEL-Filtering-and-Sorting) - (884★) Ready-made AIOStreams templates and AIOMetadata configs.
-- [Stremio Status](https://github.com/SolitudePy/stremio-status) - (94★) Addon and status page showing whether Stremio addons and debrid services are up.
+- [AIOMetadata](https://github.com/cedya77/aiometadata) - (606★) Metadata addon: pick TMDB, TVDB, TVmaze, MyAnimeList or IMDb per type, with artwork from Fanart.tv. Hosted by ElfHosted and others.
+- [AIOManager](https://github.com/Sonicx161/AIOManager) - (412★) Manage addons across several Stremio accounts, sync between devices, failover rules.
+- [AIOLists](https://github.com/SebastianMorel/AIOLists) - (180★) MDBList and Trakt list management. ElfHosted retired its public instance.
+- [SEL Filtering and Sorting](https://github.com/Tam-Taro/SEL-Filtering-and-Sorting) - (948★) Ready-made AIOStreams templates and AIOMetadata configs.
+- [Stremio Status](https://github.com/SolitudePy/stremio-status) - (99★) Addon and status page showing whether Stremio addons and debrid services are up.
 - [Statusio](https://github.com/ARandomAddonDev/Statusio) - (17★) Shows premium days left for RD, AD, PM, TorBox, DL inside Stremio.
-- [EasyTorbox](https://github.com/easy-torbox/stremio) - (83★) Browser-only tool that sets up Stremio with a TorBox API key in one click.
-- [DMM Cast](https://debridmediamanager.com/stremio) - Stream your DMM library and members' casts in Stremio. RD, AD, TorBox, PM, Offcloud, DL.
-- [SubMaker](https://github.com/xtremexq/StremioSubMaker) - (150★) Subtitles from several sources plus AI translation with your own key.
-- [SubSense](https://github.com/NepiRaw/Stremio-SubSense) - (42★) Subtitle aggregator: OpenSubtitles, SubDL, SubSource, AnimeTosho and more.
-- [FilmWhisper](https://filmwhisper.dev) - AI movie/show search and recommendations with your own AI key.
-- [xTremio](https://github.com/izemhsn/xTremio-stremio-addon) - (15★) Turns an Xtream Codes IPTV account into Stremio catalogs. Self-hosted.
-- [TOP Streaming](https://top-streaming.stream/) - Top 10 lists from 48 streaming platforms in 93 countries.
-- [Bitgraph](https://github.com/kiskey/stremio-bitgraph) - (0★) Bitmagnet integration with RD. Work in progress.
+- [EasyTorbox](https://github.com/easy-torbox/stremio) - (90★) Browser-only tool that sets up Stremio with a TorBox API key in one click.
+- [DMM Cast](https://debridmediamanager.com/stremio) - Stream your DMM library and members' casts in Stremio. RD, AD, TorBox, PM, Offcloud, DL, Easynews.
+- [SubMaker](https://github.com/xtremexq/StremioSubMaker) - (164★) Subtitles from several sources plus AI translation with your own key.
+- [SubSense](https://github.com/NepiRaw/Stremio-SubSense) - (54★) Subtitle aggregator: OpenSubtitles, SubDL, SubSource, AnimeTosho and more.
+- [FilmWhisper](https://filmwhisper.dev) - AI movie/show search and recommendations with your own AI key. ⚠️ Down (Dec 2026): the host suspended it for exceeding its usage limits.
+- [xTremio](https://github.com/izemhsn/xTremio-stremio-addon) - (16★) Turns an Xtream Codes IPTV account into Stremio catalogs. Self-hosted.
+- [TOP Streaming](https://top-streaming.stream/) - Top 10 lists from 52 streaming platforms in 92 countries.
+- [Bitgraph](https://github.com/kiskey/stremio-bitgraph) - (0★) Bitmagnet integration with RD, TorBox or P2P. Work in progress.
 - ~~[SubHero v2](https://stremio-addons.net/addons/subhero-v2)~~ - Multi-source subtitles via Wyzie. ⚠️ Dead (Nov 2026). Both hosted instances (subhero.chromeknight.dev, subhero.onrender.com) are down.
-- [Stremio Account Bootstrapper](https://github.com/DryKillLogic/stremio-account-bootstrapper) - (275★) Sets up a Stremio or Nuvio account from a preset (minimal to all-in-one, nine languages) in a few clicks, with RD, AD, PM, DL, Offcloud, TorBox or Easynews. Wipes the existing setup. [Web version](https://bootstrapper.stremx.net).
-- [Core Builds](https://github.com/brevityA/Core-Builds) - (62★) AIOStreams templates tuned for smooth playback: bitrate caps, deduplication, sorting. r/CoreBuilds.
-- [Local Cache](https://github.com/heroiamarelo1/Local-Cache) - (22★) Android TV app that runs a Stremio addon on the TV and saves debrid or torrent streams to USB, so you watch while it downloads and without buffering.
-- [Mandrake](https://github.com/maniac75/mandrake) - (9★) Web wizard that sets up Stremio or Nuvio with AIOStreams, AIOMetadata and subtitles. Backs up your addons first and shows the plan before applying. Supports RD, AD, PM, DL, TorBox, EasyDebrid, Offcloud, Debrider and Easynews. [Web version](https://mandrake.maniac75.com).
-- [Vidhin's Regexes](https://github.com/Vidhin05/Releases-Regex) - (260★) Release regexes and ranked stream expressions based on TRaSH Guides, for sorting movie, TV and anime results. Loads as an AIOStreams template and syncs updates automatically.
-- [IntroHater](https://introhater.com/configure.html) - Skips intros, recaps and outros by re-serving your AIOStreams streams as an edited HLS stream. Needs RD, TorBox, PM or AD. [Source](https://github.com/introhaterapp/IntroHater) (32★).
+- [Stremio Account Bootstrapper](https://github.com/DryKillLogic/stremio-account-bootstrapper) - (292★) Sets up a Stremio or Nuvio account from a preset (minimal to all-in-one, nine languages) in a few clicks, with RD, AD, PM, DL, Offcloud, TorBox or Easynews. Wipes the existing setup. [Web version](https://bootstrapper.stremx.net).
+- [Core Builds](https://github.com/brevityA/Core-Builds) - (65★) AIOStreams templates tuned for smooth playback: bitrate caps, deduplication, sorting. r/CoreBuilds.
+- [Local Cache](https://github.com/heroiamarelo1/Local-Cache) - (25★) Android TV app that runs a Stremio addon on the TV and saves debrid or torrent streams to USB, so you watch while it downloads and without buffering.
+- [Mandrake](https://github.com/maniac75/mandrake) - (11★) Web wizard that sets up Stremio or Nuvio with AIOStreams, AIOMetadata and subtitles. Backs up your addons first and shows the plan before applying. Supports RD, AD, PM, DL, TorBox, EasyDebrid, Offcloud, Debrider and Easynews. [Web version](https://mandrake.maniac75.com).
+- [Vidhin's Regexes](https://github.com/Vidhin05/Releases-Regex) - (268★) Release regexes and ranked stream expressions based on TRaSH Guides, for sorting movie, TV and anime results. Loads as an AIOStreams template and syncs updates automatically.
+- [IntroHater](https://introhater.com/stremio.html) - Skips intros, recaps and outros by re-serving your debrid streams as an edited HLS stream. Needs RD, TorBox, PM or AD. [Source](https://github.com/introhaterapp/IntroHater) (39★).
 
 ## Kodi Addons
-- [Debrid Media Manager](https://debridmediamanager.com/kodi) - Browse and search films and shows in Kodi and play the cached releases DMM knows of and what members have cast, through your own account. Link Kodi with a code. RD, TorBox, AD, PM, Offcloud, DL.
-- [Umbrella](https://github.com/umbrellaplug/umbrellaplug.github.io) - (290★) Actively updated (6.7.99, Oct 2026). Supports RD, AD, PM, Offcloud, TorBox, EasyDebrid, Easynews.
+- [Debrid Media Manager](https://debridmediamanager.com/kodi) - Browse and search films and shows in Kodi and play the cached releases DMM knows of and what members have cast, through your own account. Link Kodi with a code. RD, TorBox, AD, PM, Offcloud, DL, Easynews.
+- [Umbrella](https://github.com/umbrellaplug/umbrellaplug.github.io) - (303★) Actively updated (6.8.04, Dec 2026). Supports RD, AD, PM, Offcloud, TorBox, Easynews.
 - [POV](https://github.com/kodifitzwell/repo) - Fen fork. No external scraper needed; can pull sources from AIOStreams. Supports RD, AD, PM, Offcloud, TorBox, Easynews.
-- [FenLight+](https://github.com/thejason40/FenLightPlus) - (46★) Maintained fork of FenLight, whose original was discontinued in May 2026. Supports RD, AD, PM, Offcloud, TorBox, EasyDebrid, Easynews. Tikipeter's own [Fen 4](https://tikipeter.github.io/) now only plays your PM, Offcloud, TorBox and Easynews clouds.
-- [Fen Light Tinkerer fork](https://github.com/wggriffiths/KodiPortable) - Unofficial Windows portable Kodi build with a Fen Light fork and CocoScrapers. Supports RD, PM, AD.
-- [Red Light](https://github.com/The-Red-Wizard/TheRedWizard) - (57★) Another FenLight fork, by The Red Wizard.
-- [Jacktook](https://github.com/Sam-Max/plugin.video.jacktook) - (128★) Aggregates Stremio addons, Jackett/Prowlarr, Easynews and debrid. Supports RD, AD, PM, Offcloud, TorBox.
+- [FenLight+](https://github.com/thejason40/FenLightPlus) - (45★) Maintained fork of FenLight, whose original had its final release in Nov 2024 (the Fen Light AM fork shut down in May 2026). Supports RD, AD, PM, Offcloud, TorBox, EasyDebrid, Easynews. Tikipeter's own [Fen 4](https://tikipeter.github.io/) now only plays your PM, Offcloud, TorBox and Easynews clouds.
+- [Fen Light Tinkerer fork](https://github.com/wggriffiths/KodiPortable) - Unofficial Windows portable Kodi build with a Fen Light fork and CocoScrapers. Supports RD, PM, AD, TorBox, Easynews.
+- [Red Light](https://github.com/The-Red-Wizard/TheRedWizard) - (67★) Another FenLight fork, by The Red Wizard.
+- [Jacktook](https://github.com/Sam-Max/plugin.video.jacktook) - (127★) Aggregates Stremio addons, Jackett/Prowlarr, Easynews and debrid. Supports RD, AD, PM, Offcloud, TorBox.
 - [Comet](https://github.com/g0ldyy/comet/tree/main/kodi) - Official Kodi addon for a Comet instance. Same debrid support as the Stremio addon.
-- [MediaFusion](https://github.com/mhdzumair/MediaFusion) - (964★) Also works with Stremio. Supports RD, AD, PM, DL, TorBox, Offcloud, PikPak, Seedr, Torrin, EasyDebrid.
-- [The Crew](https://team-crew.github.io/) - Movies, TV and live TV. Supports RD, AD, PM, TorBox.
-- [Otaku](https://github.com/Goldenfreddy0703/Otaku) - (180★) Anime. Supports RD, AD, PM, DL, TorBox, EasyDebrid.
-- [MegaNexus](https://github.com/MegaNexusMediaPlayer/MegaNexus) - (31★) Runs Stremio and Nuvio addons inside Kodi. Debrid built in: TorBox, PM, Offcloud, RD, AD, Easynews.
-- [a4kStreaming](https://github.com/a4k-openproject/a4kStreaming) - (58★) IMDb-based browser. Supports PM, AD.
-- [Seren](https://github.com/nixgates/plugin.video.seren) - (333★) Debrid-first. Supports RD, PM, AD. Unmaintained since 2024; a [maintained fork](https://github.com/klass-723/plugin.video.seren) fixes the 2026 Trakt changes.
-- [ResolveURL](https://github.com/Gujal00/ResolveURL) - (236★) Dependency that resolves hoster and debrid links for Fen, Umbrella, The Crew and others. RD, AD, PM, DL, Offcloud, TorBox, LinkSnappy, MegaDebrid, RPnet, SimplyDebrid.
-- [Bingie](https://github.com/matke-84/skin.bingie) - (58★) Netflix-style skin. Optimized for low-power devices.
-- [NeNeTeePee Stream](https://github.com/Appz4Fun/NeNeTeePee-Stream-Kodi) - (14★) Kodi 21 addon that streams from Usenet: searches NZBHydra2 and plays through NzbDAV's WebDAV. TMDb Helper player.
-- [EasyNews Kodi](https://github.com/tetsuosoft/EasyNewsKodi) - (28★) Searches Easynews and plays its streams in Kodi, with saved newsgroups. Kodi 19+, Easynews account needed.
-- [Account Manager Lite](https://github.com/Zaxxon709/accountmanager) - (35★) Authorize RD, PM, AD, TorBox, Offcloud, Easynews, Trakt and MDBList once and push the tokens into Fen Light, Umbrella, POV, Seren, Otaku, a4kStreaming, ResolveURL and about a dozen other addons. QR sign-in.
-- [Gaia](https://gaiakodi.com) - Movies and shows from torrent, Usenet and hoster sources. Supports PM, Offcloud, RD, TorBox, AD, DL and Debrider, plus Easynews and Orion; limited support for LinkSnappy, Mega-Debrid and a few others. Kodi 21+. [Repo](https://github.com/gaiakodi/gaiamain) (11★).
-- [Prism](https://github.com/Goldenfreddy0703/Prism) - (19★) Seren fork from the Otaku developer: movies, shows and anime in one addon, with Simkl. Supports RD, PM, AD, TorBox, Offcloud (optional). Early release.
+- [MediaFusion](https://github.com/mhdzumair/MediaFusion) - (992★) Also works with Stremio. Supports RD, AD, PM, DL, TorBox, Offcloud, PikPak, Seedr, Torrin, EasyDebrid, Debrider, High-Way, Easynews.
+- [The Crew](https://team-crew.github.io/) - Movies, TV and live TV. Supports RD, AD, PM, TorBox, Easynews.
+- [Otaku](https://github.com/Goldenfreddy0703/Otaku) - (183★) Anime. Supports RD, AD, PM, DL, TorBox, EasyDebrid, Easynews.
+- [MegaNexus](https://github.com/MegaNexusMediaPlayer/MegaNexus) - (51★) Runs Stremio and Nuvio addons inside Kodi. Debrid built in: TorBox, PM, Offcloud, RD, AD, Easynews.
+- [a4kStreaming](https://github.com/a4k-openproject/a4kStreaming) - (57★) IMDb-based browser. Supports PM.
+- [Seren](https://github.com/nixgates/plugin.video.seren) - (332★) Debrid-first. Supports RD, PM, AD. Unmaintained since 2024; a [maintained fork](https://github.com/klass-723/plugin.video.seren) fixes the 2026 Trakt changes.
+- [ResolveURL](https://github.com/Gujal00/ResolveURL) - (241★) Dependency that resolves hoster and debrid links for The Crew and other addons. RD, AD, PM, DL, Offcloud, TorBox, LinkSnappy, MegaDebrid, RPnet, SimplyDebrid.
+- [Bingie](https://github.com/matke-84/skin.bingie) - (59★) Netflix-style skin. Optimized for low-power devices.
+- [Backlot](https://appz4fun.github.io/Backlot/) - Formerly NeNeTeePee Stream. Kodi 21 addon that streams from Usenet: searches NZBHydra2 or Prowlarr and plays through NzbDAV, RustyGet, NZBGet or StreamNZB. TMDb Helper player. In beta (Dec 2026).
+- [EasyNews Kodi](https://github.com/tetsuosoft/EasyNewsKodi) - (29★) Searches Easynews and plays its streams in Kodi, with saved newsgroups. Kodi 19+, Easynews account needed.
+- ~~[Account Manager Lite](https://github.com/Zaxxon709/accountmanager)~~ - (33★) Authorize RD, PM, AD, TorBox, Offcloud, Easynews, Trakt and MDBList once and push the tokens into Fen Light, Umbrella, POV, Seren, Otaku, a4kStreaming, ResolveURL and about a dozen other addons. QR sign-in. ⚠️ Dead (Dec 2026). Retired by its author in Nov 2026 and the downloads were removed.
+- [Gaia](https://gaiakodi.com) - Movies and shows from torrent, Usenet and hoster sources. Supports PM, Offcloud, RD, TorBox, AD, DL and Debrider, plus Easynews and Orion; limited support for LinkSnappy, Mega-Debrid and a few others. Kodi 21+. [Repo](https://github.com/gaiakodi/gaiamain) (12★).
+- [Prism](https://github.com/Goldenfreddy0703/Prism) - (22★) Seren fork from the Otaku developer: movies, shows and anime in one addon, with Simkl. Supports RD, PM, AD, TorBox, Offcloud (optional). Early release.
 
 ## Proxy & Infrastructure
 - [MediaFlow Proxy](https://github.com/mhdzumair/mediaflow-proxy) - (852★) Streaming proxy for HTTP(S), HLS and MPEG-DASH with ClearKey DRM decryption. Enables Stremio addons to proxy debrid streams, bypassing IP restrictions. Also supports IPTV (Xtream Codes), Acestream.
