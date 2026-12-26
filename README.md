@@ -55,14 +55,14 @@ and offer video playback. The list below records what each service supports.
 - [AllDebrid](https://alldebrid.com/?uid=1kk5i&lang=en) - `€2.99/30d` subscription, one-time `€3.99/30d` `€8.99/90d` `€24.99/300d` — torrents, OCH (42 hosts, 15 with daily quotas, e.g. Mega 250GB). `30` active magnets documented (80 ran without error in a test), `1,000` magnets total. API limit `12 req/s` / `600 req/min`. Free trial: 7 days or 25GB, SMS check. Download links work from any IP, but datacenter IPs are blocked and VPN IPs need approval (up to 12h).
 - [Daily Leech](https://dailyleech.com/) - `$5.50/30d` auto-renewing, one-time `$7.15/30d` `$18.70/100d` `$34.10/210d` `$66/455d` — OCH, torrents. Fresh daily quota per host, chat-style downloader. Free accounts can read the chat but not generate links.
 - [Debrid-Link](https://debrid-link.com/id/diG1t) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` `€25/300d` — torrents (seeds private torrents for 20 days), OCH (39-40 hosts depending on where you connect from). `20` active torrents, `1TB` max torrent, `2,500` files per torrent, `50` uncached torrents/day (cached ones don't count), `400GB/day`. Download links work from any IP.
-- [Fakir Debrid](https://fakirdebrid.net/) - `$8/7d` `$12/30d` `$30/90d` `$50/180d` `$90/yr`, or `$28` for 200GB used within a year with no daily limit (prices and limits as of Nov 2026) — OCH (63 hosts), torrents. Plans allow `50GB` and `300` links a day, with per-host daily and weekly caps (e.g. Rapidgator 35GB/day, K2S 10GB/day). Best for niche hosters (Filejoker, K2S, Emload). Torrents come zipped and password-protected. ⚠️ Its torrent page says the torrent service is currently unavailable (Nov 2026). 4.1/5 on Trustpilot (40 reviews).
+- [Fakir Debrid](https://fakirdebrid.net/) - paid plans, check the site for current prices — OCH, torrents. Daily limits per host. ⚠️ Its torrent page said the torrent service was unavailable in Nov 2026. 4.1/5 on Trustpilot (40 reviews).
 - [LinkSnappy](https://linksnappy.com/) - `$4.99/7d` `$12.99/30d` `$29.99/90d` `$54.99/180d` — OCH (claims 50 hosts, status API lists 21 with 11 online, Dec 2026), torrents (no seeding). Data limits on a few hosts only. Links are locked to the IP that generated them; VPN allowed. 1.6/5 on Trustpilot (341 reviews).
 - [Mega-Debrid](https://www.mega-debrid.eu/) - `€4/30d` `€9/90d` `€16/180d` — OCH (advertises 100 hosts, lists 36 file hosts and 48 streaming sites), torrent-to-DDL converter. `20` active torrents, `500GB` max torrent (auto-splits at 200GB), `100` torrents/day. Good RapidGator support. Free test quota on sign-up.
 - [Offcloud](https://offcloud.com/) - `€10/mo` `€40/yr` — torrents, direct links and video sites, cloud upload to FTP/cloud storage. Sold in Jan 2026 and rebuilt by a new team; lifetime plans were ended. Shares Premiumize's torrent cache. Links work from several IPs at once.
 - [Opdeb](https://www.opdeb.com/) - `€5/mo` `€20/6mo` `€35/yr` — OCH (50+ hosts), torrents, web player. Per-host daily link limits (e.g. ddownload 10/day). VPN/proxy allowed. Since 2017.
 - [ProLeech](https://proleech.link/) - `~€7.60/30d` `€20/90d` `€61/yr` — OCH (50+ hosts), torrents. Per-host daily limits (e.g., Rapidgator 100GB, K2S 5GB). No file storage (proxy-only); links work only for your IP. Android app, browser extensions. 3.1/5 on Trustpilot (19 reviews).
-- [Real-Debrid](http://real-debrid.com/?id=20474106) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` (as of Aug 2026; the pricing page now needs a login) — torrents, OCH. `100` active torrents, `2TB` max torrent, 72h to finish a download. No fixed overall bandwidth cap, but some hosts have traffic limits and excessive use can bring temporary restrictions. Sharing an account or its links can get it suspended; VPS/datacenter use needs paid Remote Traffic (`€3/100GB`). Refuses some releases by name since May 2026 (`451 infringing_file`).
-- [RPNet](https://premium.rpnet.biz) - `$7.50/mo` — OCH (55+ hosts), magnet links, VPN included. Storage and traffic limits are not published. Reportedly taken over by Premiumize in 2022, never confirmed.
+- [Real-Debrid](http://real-debrid.com/?id=20474106) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` (as of Sep 2026; the pricing page needs a login) — torrents, OCH. `100` active torrents, `2TB` max torrent, 72h to finish a download. No fixed overall bandwidth cap, but some hosts have traffic limits and excessive use can bring temporary restrictions. Sharing an account or its links can get it suspended; VPS/datacenter use needs paid Remote Traffic (`€3/100GB`). Refuses some releases by name since May 2026 (`451 infringing_file`).
+- [RPNet](https://premium.rpnet.biz) - `$7.50/mo` — OCH (55+ hosts), magnet links, VPN included. Storage and traffic limits are not published.
 - ~~[BOBY](https://boby.sh)~~ - ⚠️ Dead (Nov 2026). boby.sh has no address record on Cloudflare or Google DNS. The Wayback Machine last captured the site in May 2026.
 - ~~[EasyDebrid](https://easydebrid.com/)~~ - `$4.50/mo` (sold via Paradise-Cloud) — ⚠️ Abandoned (Nov 2026). The site still takes payments, but users report the operator gone, payments taken and the service failing for many, though it still worked for some in Jun 2026 (r/EasyDebrid, Mar-Dec 2026). Its successor Debrider is listed under Torrent + Usenet. Avoid.
 
@@ -163,7 +163,7 @@ No file-host unlocking or Usenet. Both also fetch direct URLs.
 ### Regional Multihosters & Related Services
 
 <details>
-  <summary>Poland 🇵🇱 — 14+ services (richest non-English ecosystem)</summary>
+  <summary>Poland 🇵🇱 — 14+ services</summary>
 
   - [Filebit.pl](https://filebit.pl) - 37 hosts. From 7.99 zł, time or transfer-based pricing.
   - [Rapideo.net](https://rapideo.net) - 56 hosts. 1GB free to start. Since 2009.
@@ -179,11 +179,11 @@ No file-host unlocking or Usenet. Both also fetch direct URLs.
   - [Pliko.pl](https://pliko.pl)
   - [Rapidb.it](https://rapidb.it) - 10 hosts.
   - [DropX](https://dropx.to) - 7 hosts.
-  - [Turbix.pl](https://turbix.pl) - ⚠️ 403 from its web host everywhere tried (Dec 2026), so unconfirmed.
-  - [Rapids24.pl](https://rapids24.pl) - ⚠️ 403 from its web host (Dec 2026), so unconfirmed.
+  - [Turbix.pl](https://turbix.pl) - ⚠️ Last seen online in Jun 2026, now refuses every network tried (403, Dec 2026).
+  - [Rapids24.pl](https://rapids24.pl) - ⚠️ Online in Dec 2026, but refuses many networks (403).
   - ~~[RapidGrab.pl](https://rapidgrab.pl)~~ - now redirects to Rapideo.net.
   - ~~Fastfiles.pl~~ - now redirects to Zapisz.se.
-  - Easyfiles.pl - ⚠️ 403 from its web host everywhere tried (Dec 2026), so unconfirmed.
+  - ~~Easyfiles.pl~~ - ⚠️ Closed. Its page title read "Serwis został zamknięty" (service closed) in Sep 2026.
 </details>
 
 <details>
@@ -229,15 +229,15 @@ No file-host unlocking or Usenet. Both also fetch direct URLs.
 
 ### Chinese Cloud Torrent Services
 
-PikPak is widely reported to be a Xunlei spin-off for overseas markets (no public confirmation from Xunlei). The Chinese "offline download" (离线下载 / 云下载 / 云添加) ecosystem is massive and largely unknown in Western debrid circles. Most of these need a mainland phone number and Chinese payment.
+Chinese cloud drives with "offline download" (离线下载 / 云下载 / 云添加), which fetches torrents and links to the drive server-side. Some need a mainland phone number.
 
 <details>
   <summary>Chinese services</summary>
 
   - [115](https://115.com) - free 15GB, no cloud download / `¥300/yr` (~$45) VIP, no extra storage / `¥500/yr` (~$75) VIP + 15TB (5TB outside promotions) — "King of offline downloads." Annual VIP is sold with 1,500 cloud downloads/mo, up to 500GB each, but new buyers report getting 500 (Dec 2026). Needs Chinese phone.
-  - [Xunlei Cloud](https://pan.xunlei.com) - free 10GB, a few cloud adds / cloud-only member `¥198/yr` (~$30), 10TB, 500 cloud adds/day, 2TB/mo retrieval / annual Super Member `¥264/yr` (~$39), 12TB, 1,000 cloud adds/day, 10TB/mo — China's largest P2P network. Login accepts international numbers.
+  - [Xunlei Cloud](https://pan.xunlei.com) - free 10GB, a few cloud adds / cloud-only member `¥198/yr` (~$30), 10TB, 500 cloud adds/day, 2TB/mo retrieval / annual Super Member `¥264/yr` (~$39), 12TB, 1,000 cloud adds/day, 10TB/mo.
   - [Guangya Cloud (光鸭云盘)](https://www.guangyapan.com) - free 2TB / `¥258/yr` auto-renewing (~$39), first year `¥108` (~$16) for new or `¥188` (~$28) for existing customers — Xunlei's new drive (2026). Batch cloud-add of magnet, ed2k and HTTP links (3/day free, 1,000/day paid), up to 500TB on paid plans. SMS login with a mainland number only.
-  - [Quark](https://pan.quark.cn) - free 10GB (throttled) / SVIP `¥198/yr` (~$30), 8TB / SVIP+ `¥258/yr` (~$39), 10TB — Alibaba-owned. Magnet, ed2k and .torrent offline download. Needs Chinese (+86) phone.
+  - [Quark](https://pan.quark.cn) - free 10GB (throttled) / SVIP `¥198/yr` (~$30), 8TB / SVIP+ `¥258/yr` (~$39), 10TB — Alibaba-owned. Magnet, ed2k and .torrent offline download.
   - [Baidu Pan](https://pan.baidu.com) - free space reportedly 10-200GB for new accounts, no longer 2TB / SVIP `¥298/yr` (~$45) list (5TB, 1,000 cloud adds/day) — largest user base. Cloud add (离线下载) of links and torrents; free users earn adds by watching ads. Severely throttled on free.
   - [BitQiu](https://pan.bitqiu.com) - free 20GB, no cloud download / SVIP `¥298/yr` (~$45), 6TB — "Southern 115." Cloud download is members-only (not on iOS).
   - [123 Cloud](https://123pan.com) - free tier cut in Dec 2026: 20GB/mo of uploads the service does not already store, and free downloads only from 02:00 to 09:00 China time for files you uploaded yourself / `¥164.9/yr` (~$25, 10TB) to `¥329.9/yr` (~$49, 50TB) — no speed cap for anyone. HTTP and magnet offline download with a 1-3TB/mo quota. WebDAV on the 50TB plan.
@@ -260,9 +260,9 @@ PikPak is widely reported to be a Xunlei spin-off for overseas markets (no publi
   - [GigaLeecher](https://www.gigaleecher.com) - Rapidgator, DepositFiles, FileFactory and more.
   - [AlemdarLeech](https://alemdarleech.net) - CBox chat generator, VIP `$7.99/30d` to `$58.99/375d`.
   - [Leech Space](https://leech.space) - directory/PLG
-  - [TurkDown](https://turkdown.com) - free, torrent section. Answered 403 on every network tried (Dec 2026).
+  - [TurkDown](https://turkdown.com) - free, torrent section. Online in Dec 2026, but refuses many networks (403).
   - ~~[VNZLeech](https://vnzleech.com)~~ - Vietnamese. ⚠️ Dead (Dec 2026). Domain now redirects to MultiDebrid.
-  - [KingOfDown](https://kingofdown.com) - free, ad-supported. Site dated 2014, host list mostly defunct.
+  - [KingOfDown](https://kingofdown.com) - free, ad-supported. Site dated 2014, its host list includes many defunct hosts.
   - [MultiLeech](https://multileech.net) - CBox, free plus VIP. Loads from some networks only (503 from others, Dec 2026).
   - ~~[PremiumLinkGenerator.com](https://premiumlinkgenerator.com)~~ - ⚠️ Scam. Trustpilot reviewers (Sep and Nov 2026) got only corrupted files. The bare domain bounces through a vk.com redirect to ww.premiumlinkgenerator.com.
   - ~~[AnyDebrid](https://anydebrid.com/)~~ - see the scam warning above.
