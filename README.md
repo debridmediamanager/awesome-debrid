@@ -677,38 +677,41 @@ Run your own cloud torrent service on a VPS or at home. Most are open source; ch
 </details>
 
 ## Communities
+
+Subreddits list weekly visitors, Discord servers list members (Dec 2026).
+
 - [Debrid Media Manager + zurg + rex subreddit](https://www.reddit.com/r/debridmediamanager/)
 - [Debrid Media Manager + zurg + rex Discord](https://discord.com/invite/7u4YjMThXP)
-- [Real-Debrid subreddit](https://www.reddit.com/r/RealDebrid/) - (106k) Unofficial
-- [r/TorBoxApp](https://www.reddit.com/r/TorBoxApp/) - (34k) TorBox ecosystem
-- [r/AllDebrid](https://www.reddit.com/r/AllDebrid/) - (5.2k) Unofficial AllDebrid community
-- [r/Premiumize](https://www.reddit.com/r/Premiumize/) - (14k) Official Premiumize community
-- [r/StremioAddons](https://www.reddit.com/r/StremioAddons/) - (294k) Stremio addons
-- [r/Stremio](https://www.reddit.com/r/Stremio/) - (232k) Stremio app
-- [r/aiostreams](https://www.reddit.com/r/aiostreams/) - (7.8k) AIOStreams help forum
-- [r/torrentio](https://www.reddit.com/r/torrentio/) - (16k) Unofficial Torrentio community
-- [r/Nuvio](https://www.reddit.com/r/Nuvio/) - (66k) Nuvio, an open-source player for Stremio addons
-- [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) - (231k) Kodi debrid addons
-- [r/Piracy](https://www.reddit.com/r/Piracy/) - (3.1M) General (heavy debrid discussion)
-- [r/Debrid_Stream_App](https://www.reddit.com/r/Debrid_Stream_App/) - (12k) DebridStream app
-- [r/DebridVault](https://www.reddit.com/r/DebridVault/) - (2.8k) Debrid Vault + Eclipse
-- [r/SynclerApp](https://www.reddit.com/r/SynclerApp/) - (14k) Syncler
-- [r/strmr](https://www.reddit.com/r/strmr/) - (1.8k) Strmr app
-- [r/elfhosted](https://www.reddit.com/r/elfhosted/) - (1.4k) ElfHosted
-- [r/seedboxes](https://www.reddit.com/r/seedboxes/) - (79k) Seedbox + cloud torrent discussion
-- [r/DataHoarder](https://www.reddit.com/r/DataHoarder/) - (1M) Cloud torrent discussions
+- [Real-Debrid subreddit](https://www.reddit.com/r/RealDebrid/) - (36k weekly visitors) Unofficial
+- [r/TorBoxApp](https://www.reddit.com/r/TorBoxApp/) - (39k weekly visitors) TorBox ecosystem
+- [r/AllDebrid](https://www.reddit.com/r/AllDebrid/) - (3.2k weekly visitors) Unofficial AllDebrid community
+- [r/Premiumize](https://www.reddit.com/r/Premiumize/) - (6.7k weekly visitors) Official Premiumize community
+- [r/StremioAddons](https://www.reddit.com/r/StremioAddons/) - (219k weekly visitors) Stremio addons
+- [r/Stremio](https://www.reddit.com/r/Stremio/) - (98k weekly visitors) Stremio app
+- [r/aiostreams](https://www.reddit.com/r/aiostreams/) - (8.1k weekly visitors) AIOStreams help forum
+- [r/torrentio](https://www.reddit.com/r/torrentio/) - (3.5k weekly visitors) Unofficial Torrentio community
+- [r/Nuvio](https://www.reddit.com/r/Nuvio/) - (92k weekly visitors) Nuvio, an open-source player for Stremio addons
+- [r/Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/) - (41k weekly visitors) Kodi debrid addons
+- [r/Piracy](https://www.reddit.com/r/Piracy/) - (2.7M weekly visitors) General (heavy debrid discussion)
+- [r/Debrid_Stream_App](https://www.reddit.com/r/Debrid_Stream_App/) - (3.9k weekly visitors) DebridStream app
+- [r/DebridVault](https://www.reddit.com/r/DebridVault/) - (633 weekly visitors) Debrid Vault + Eclipse
+- [r/SynclerApp](https://www.reddit.com/r/SynclerApp/) - (1.0k weekly visitors) Syncler
+- [r/strmr](https://www.reddit.com/r/strmr/) - (131 weekly visitors) Strmr app
+- [r/elfhosted](https://www.reddit.com/r/elfhosted/) - (335 weekly visitors) ElfHosted
+- [r/seedboxes](https://www.reddit.com/r/seedboxes/) - (11k weekly visitors) Seedbox + cloud torrent discussion
+- [r/DataHoarder](https://www.reddit.com/r/DataHoarder/) - (571k weekly visitors) Cloud torrent discussions
 - ~~[r/Addons4Stremio](https://www.reddit.com/r/Addons4Stremio/)~~ - Stremio addon discussion. ⚠️ Dead (Nov 2026). Reddit: "We couldn't find that community".
-- ~~[r/OnlyDebrid](https://www.reddit.com/r/OnlyDebrid/)~~ - OnlyDebrid service. ⚠️ Dead (Nov 2026). Restricted, 76 members, no posts since Jul 2025.
-- [TorBox Discord](https://discord.gg/torbox) - (50k) Official
-- [Stremio Community Discord](https://discord.stremio-addons.net) - (21k) r/StremioAddons and stremio-addons.net
-- [AIOStreams Discord](https://discord.viren070.me) - (23k) AIOStreams and Viren070's addons
-- [Comet Discord](https://discord.com/invite/UJEqpT42nb) - (5.1k)
-- [Riven Discord](https://discord.riven.tv) - (3.9k)
-- [DUMB Discord](https://discord.gg/T6uZGy5XYb) - (2k)
-- [cli_debrid Discord](https://discord.gg/ynqnXGJ4hU) - (1.3k)
-- [Savvy Servers Discord](https://discord.gg/vMSnNcd7m5) - (1.1k) Savvy Guides / Sailarr's Guide
-- [plex_debrid Discord](https://discord.gg/jMpyFryfaj) - (2.7k) Project archived since 2024
-- [ElfHosted Discord](https://discord.elfhosted.com) - (6.7k)
+- ~~[r/OnlyDebrid](https://www.reddit.com/r/OnlyDebrid/)~~ - OnlyDebrid service. ⚠️ Dead (Nov 2026). Restricted, no posts since Jul 2025.
+- [TorBox Discord](https://discord.gg/torbox) - (52k members) Official
+- [Stremio Community Discord](https://discord.stremio-addons.net) - (22k members) r/StremioAddons and stremio-addons.net
+- [AIOStreams Discord](https://discord.viren070.me) - (24k members) AIOStreams and Viren070's addons
+- [Comet Discord](https://discord.com/invite/UJEqpT42nb) - (5.4k members)
+- [Riven Discord](https://discord.riven.tv) - (3.8k members)
+- [DUMB Discord](https://discord.gg/T6uZGy5XYb) - (2.1k members)
+- [Clyde Discord](https://discord.gg/ynqnXGJ4hU) - (1.3k members) Clyde (formerly cli_debrid) and mediastorm
+- [Savvy Servers Discord](https://discord.gg/vMSnNcd7m5) - (1.1k members) Savvy Guides / Sailarr's Guide
+- [plex_debrid Discord](https://discord.gg/jMpyFryfaj) - (2.7k members) Project archived since 2024
+- [ElfHosted Discord](https://discord.elfhosted.com) - (6.9k members)
 - ~~[SeerrBridge Discord](https://discord.gg/seerrbridge)~~ - ⚠️ Dead (Nov 2026). Invite no longer valid; the repo no longer links a Discord.
 
 ## Guides and Tutorials
