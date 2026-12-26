@@ -229,7 +229,7 @@ No file-host unlocking or Usenet. Both also fetch direct URLs.
 
 ### Chinese Cloud Torrent Services
 
-Chinese cloud drives with "offline download" (离线下载 / 云下载 / 云添加), which fetches torrents and links to the drive server-side. Some need a mainland phone number. Xunlei, Quark and 123 Cloud figures follow [SSPAI's December 2026 comparison](https://sspai.com/post/121117).
+Chinese cloud drives with "offline download" (离线下载 / 云下载 / 云添加), which fetches torrents and links to the drive server-side. Some need a mainland phone number. Xunlei, Quark and 123 Cloud figures, and Weiyun's yearly price, follow [SSPAI's December 2026 comparison](https://sspai.com/post/121117).
 
 <details>
   <summary>Chinese services</summary>
