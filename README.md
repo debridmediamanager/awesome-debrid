@@ -1,7 +1,7 @@
 # awesome-debrid [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of debrid services and the apps tools and guides built around them for streaming and downloading.
-Dead parked or hijacked entries are struck through and dated.
+A curated list of debrid services and the apps, tools and guides built around them for streaming and downloading.
+Dead, parked or hijacked entries are struck through, with a date where known.
 
 [r/awesomedebrid](https://www.reddit.com/r/awesomedebrid/)
 
@@ -14,7 +14,7 @@ Dead parked or hijacked entries are struck through and dated.
   - [Cloud Torrent Services](#cloud-torrent-services)
   - [Torrent-to-DDL Converters](#torrent-to-ddl-converters)
   - [Supports One-Click Hosters Only](#supports-one-click-hosters-only)
-  - [Regional Multihosters](#regional-multihosters)
+  - [Regional Multihosters & Related Services](#regional-multihosters--related-services)
   - [Chinese Cloud Torrent Services](#chinese-cloud-torrent-services)
   - [Free Premium Link Generators](#free-premium-link-generators)
   - [Self-Hosted Cloud Torrent](#self-hosted-cloud-torrent)
@@ -30,7 +30,7 @@ Dead parked or hijacked entries are struck through and dated.
 - [Content Managers](#content-managers)
 - [Streaming Apps](#streaming-apps)
 - [Download Managers](#download-managers)
-- [Browser Extensions](#browser-extensions)
+- [Browser & Desktop Extensions](#browser--desktop-extensions)
 - [Telegram & Discord Bots](#telegram--discord-bots)
 - [API Libraries](#api-libraries)
 - [Deployment Stacks](#deployment-stacks)
@@ -52,75 +52,79 @@ and offer video playback. The list below records what each service supports.
 ## Debrid Services
 
 ### Supports Torrent + One-Click Hosters
-- [AllDebrid](https://alldebrid.com/?uid=1kk5i&lang=en) - `€2.99/30d` subscription, one-time `€3.99/30d` `€8.99/90d` `€24.99/300d` — torrents, OCH (52 hosts, 18 with daily quotas, e.g. Mega 250GB). `30` active magnets documented (80 ran without error in a test), `1,000` magnets total. API limit `12 req/s` / `600 req/min`. Free trial: 7 days or 25GB, SMS check. Download links work from any IP, but datacenter IPs are blocked and VPN IPs need approval (up to 12h).
-- [Debrid-Link](https://debrid-link.com/id/diG1t) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` `€25/300d` — torrents (seeds for 20 days), OCH (42 hosts). `20` active torrents, `1TB` max torrent, `2,500` files per torrent, `50` uncached torrents/day (cached ones don't count), `400GB/day`. Download links work from any IP.
-- [Fakir Debrid](https://fakirdebrid.net/) - `$8/7d` `$12/30d` `$30/90d` `$50/180d` `$90/yr`, or `$28` for 200GB used within a year with no daily limit — OCH (63 hosts), torrents. Plans allow `50GB` and `300` links a day, with per-host daily and weekly caps (e.g. Rapidgator 35GB/day, K2S 10GB/day). Best for niche hosters (Filejoker, K2S, Emload). Torrents come zipped and password-protected. ⚠️ Its torrent page says the torrent service is currently unavailable (Nov 2026). 4.1/5 on Trustpilot (40 reviews).
-- [LinkSnappy](https://linksnappy.com/) - `$4.99/7d` `$12.99/30d` `$29.99/90d` `$54.99/180d` — OCH (~50 hosts), torrents (no seeding). Data limits on a few hosts only. Links are locked to the IP that generated them; VPN allowed. 1.3/5 on Trustpilot (338 reviews).
-- [Mega-Debrid](https://www.mega-debrid.eu/) - `€4/30d` `€9/90d` `€16/180d` — OCH (100 hosts), torrent-to-DDL converter. `20` simultaneous downloads, `500GB` max torrent (auto-splits at 200GB), `100` downloads/day. Good RapidGator support. Free test quota on sign-up.
+- [AllDebrid](https://alldebrid.com/?uid=1kk5i&lang=en) - `€2.99/30d` subscription, one-time `€3.99/30d` `€8.99/90d` `€24.99/300d` — torrents, OCH (42 hosts, 15 with daily quotas, e.g. Mega 250GB). `30` active magnets documented (80 ran without error in a test), `1,000` magnets total. API limit `12 req/s` / `600 req/min`. Free trial: 7 days or 25GB, SMS check. Download links work from any IP, but datacenter IPs are blocked and VPN IPs need approval (up to 12h).
+- [Daily Leech](https://dailyleech.com/) - `$5.50/30d` auto-renewing, one-time `$7.15/30d` `$18.70/100d` `$34.10/210d` `$66/455d` — OCH, torrents. Fresh daily quota per host, chat-style downloader. Free accounts can read the chat but not generate links.
+- [Debrid-Link](https://debrid-link.com/id/diG1t) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` `€25/300d` — torrents (seeds private torrents for 20 days), OCH (39-40 hosts depending on where you connect from). `20` active torrents, `1TB` max torrent, `2,500` files per torrent, `50` uncached torrents/day (cached ones don't count), `400GB/day`. Download links work from any IP.
+- [Fakir Debrid](https://fakirdebrid.net/) - `$8/7d` `$12/30d` `$30/90d` `$50/180d` `$90/yr`, or `$28` for 200GB used within a year with no daily limit (prices and limits as of Nov 2026) — OCH (63 hosts), torrents. Plans allow `50GB` and `300` links a day, with per-host daily and weekly caps (e.g. Rapidgator 35GB/day, K2S 10GB/day). Best for niche hosters (Filejoker, K2S, Emload). Torrents come zipped and password-protected. ⚠️ Its torrent page says the torrent service is currently unavailable (Nov 2026). 4.1/5 on Trustpilot (40 reviews).
+- [LinkSnappy](https://linksnappy.com/) - `$4.99/7d` `$12.99/30d` `$29.99/90d` `$54.99/180d` — OCH (claims 50 hosts, status API lists 21 with 11 online, Dec 2026), torrents (no seeding). Data limits on a few hosts only. Links are locked to the IP that generated them; VPN allowed. 1.6/5 on Trustpilot (341 reviews).
+- [Mega-Debrid](https://www.mega-debrid.eu/) - `€4/30d` `€9/90d` `€16/180d` — OCH (advertises 100 hosts, lists 36 file hosts and 48 streaming sites), torrent-to-DDL converter. `20` active torrents, `500GB` max torrent (auto-splits at 200GB), `100` torrents/day. Good RapidGator support. Free test quota on sign-up.
 - [Offcloud](https://offcloud.com/) - `€10/mo` `€40/yr` — torrents, direct links and video sites, cloud upload to FTP/cloud storage. Sold in Jan 2026 and rebuilt by a new team; lifetime plans were ended. Shares Premiumize's torrent cache. Links work from several IPs at once.
 - [Opdeb](https://www.opdeb.com/) - `€5/mo` `€20/6mo` `€35/yr` — OCH (50+ hosts), torrents, web player. Per-host daily link limits (e.g. ddownload 10/day). VPN/proxy allowed. Since 2017.
-- [ProLeech](https://proleech.link/) - `~€7.60/30d` `€20/90d` `€61/yr` — OCH (50+ hosts), torrents. Per-host daily limits (e.g., Rapidgator 40GB, K2S 5GB). No file storage (proxy-only); links work only for your IP. Android app, browser extensions. 3.1/5 on Trustpilot (19 reviews).
-- [Real-Debrid](http://real-debrid.com/?id=20474106) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` — torrents, OCH. `100` active torrents, `2TB` max torrent, 72h to finish a download. No bandwidth cap. Links are tracked per IP and sharing gets accounts flagged; VPS/datacenter use needs paid Remote Traffic (`€3/100GB`). Refuses some releases by name since May 2026 (`451 infringing_file`).
-- [RPNet](https://premium.rpnet.biz) - `$7.50/mo` — OCH (55+ hosts), magnet links, VPN included. `500GB` storage, point-based traffic (~1000 pts). Per-host daily limits (e.g., Rapidgator 50GB/day). Torrents don't cost points. Acquired by Premiumize 2022.
-- ~~[BOBY](https://boby.sh)~~ - ⚠️ Dead (Nov 2026). boby.sh has no address record on Cloudflare or Google DNS, and no other trace of the service turned up.
-- ~~[EasyDebrid](https://easydebrid.com/)~~ - `$4.50/mo` (sold via Paradise-Cloud) — ⚠️ Abandoned (Nov 2026). The site still takes payments, but users report the operator gone and the service not working (r/EasyDebrid, Mar and Jun 2026). Its successor Debrider is listed under Torrent + Usenet. Avoid.
+- [ProLeech](https://proleech.link/) - `~€7.60/30d` `€20/90d` `€61/yr` — OCH (50+ hosts), torrents. Per-host daily limits (e.g., Rapidgator 100GB, K2S 5GB). No file storage (proxy-only); links work only for your IP. Android app, browser extensions. 3.1/5 on Trustpilot (19 reviews).
+- [Real-Debrid](http://real-debrid.com/?id=20474106) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` — torrents, OCH. `100` active torrents, `2TB` max torrent, 72h to finish a download. No fixed overall bandwidth cap, but some hosts have traffic limits and excessive use can bring temporary restrictions. Sharing an account or its links can get it suspended; VPS/datacenter use needs paid Remote Traffic (`€3/100GB`). Refuses some releases by name since May 2026 (`451 infringing_file`).
+- [RPNet](https://premium.rpnet.biz) - `$7.50/mo` — OCH (55+ hosts), magnet links, VPN included. Storage and traffic limits are not published. Reportedly taken over by Premiumize in 2022, never confirmed.
+- ~~[BOBY](https://boby.sh)~~ - ⚠️ Dead (Nov 2026). boby.sh has no address record on Cloudflare or Google DNS. The Wayback Machine last captured the site in May 2026.
+- ~~[EasyDebrid](https://easydebrid.com/)~~ - `$4.50/mo` (sold via Paradise-Cloud) — ⚠️ Abandoned (Nov 2026). The site still takes payments, but users report the operator gone, payments taken and the service failing for many, though it still worked for some in Jun 2026 (r/EasyDebrid, Mar-Dec 2026). Its successor Debrider is listed under Torrent + Usenet. Avoid.
 
 <details>
   <summary>Not yet verified</summary>
 
-  - [BestDebrid](https://bestdebrid.com/) - `€3/15d` `€5/31d` `€25/180d` `€45/yr`, `€4.50/mo` subscription — torrents (seedbox), OCH. VPN/proxy allowed. ⚠️ Scam reports on Reddit; 3.7/5 on Trustpilot from only 12 reviews.
-  - [Zevera](https://www.zevera.com/) - pricing page errors out (Nov 2026) — torrents ("Instant Torrent"), cloud import. Relaunched by a new team. ⚠️ 1.1/5 on Trustpilot (141 reviews), not in major comparison guides.
+  - [BestDebrid](https://bestdebrid.com/) - `€3/15d` `€5/31d` `€25/180d` `€45/yr`, `€4.50/mo` subscription — torrents (seedbox), OCH. VPN/proxy allowed. 3.8/5 on Trustpilot from only 13 reviews.
+  - [Zevera](https://www.zevera.com/) - pricing page needs a login (Dec 2026) — torrents ("Instant Torrent"), cloud import. Relaunched by a new team. ⚠️ 1.1/5 on Trustpilot (141 reviews), not in major comparison guides.
 </details>
 
 ### Supports Torrent + Usenet
-Everything here also takes NZBs; most also unlock one-click hosters.
+Everything here supports Usenet; most also unlock one-click hosters.
 
-- [Cocoleech](https://cocoleech.com/) - `$14.99/31d` `$29.99/90d` `$79.99/yr` (one-time, no auto-renewal) — OCH, magnets, Usenet, includes VPN. Per-hoster daily quotas (shown in your account). Accepts card, PayPal, crypto, Paysafecard.
-- [DASAN](https://dasan.co) - pay-per-GB, no expiry: `$2.99/35GB` to `$50/2TB`, torrent/Usenet-only `$21/1TB` — torrents, Usenet, OCH (40+ hosts), 600+ video sites. Torrents and Usenet cost 30% less volume. Free: one job up to 500MB per day, no account. `100GB` max file, `10-day` file retention. JDownloader plugin.
-- [Deepbrid](https://www.deepbrid.com/) - `€4.50/14d` `€4.99/30d` `€12.99/90d` `€19.99/180d` `€32.99/yr` — torrents, Usenet, OCH (80+ hosts). `50` active torrents, `200GB` max download, unlimited bandwidth. Free tier (5 links/day). VPN allowed for premium. Own Stremio addon with a Usenet mode; users report it much improved in 2026 after an unreliable 2025.
-- [High-Way](https://high-way.me/) - Basic `€6.99/mo` `€69/yr`, Pro `€9.99/mo` `€99/yr`, Unlimited `€14.99/mo` `€149/yr`; one-time traffic from `€9.99/250GB`, no expiry; free tier — torrents, Usenet (25 connections, 50 on Unlimited), OCH (19 hosts), TV recorder for 34 German channels. Only host downloads count against the monthly `200GB`/`1TB`/fair-use traffic, multiplied by a per-host factor. Without a subscription, one-time traffic is also used for Usenet, torrents and TV, with `10` active transfers and 2-week retention. `500GB`/`1TB`/`2TB` storage, `20`/`40`/`80` active transfers, `300GB` max torrent. WebDAV, SFTP, API. German-language; sign-ups are reviewed by hand.
-- [premium.to](https://premium.to/) - volume-based `€5/125GB` `€10/300GB` `€25/850GB`, or `€25/1500GB` Usenet + 5-host traffic (no expiration) — torrents, Usenet (4,000 days retention), OCH (8 hosts). Torrents cost ~40% of file size from volume (20% add + 20% download). Multi-IP and simultaneous sharing allowed. Bitcoin accepted.
-- [Premiumize](https://www.premiumize.me/) - `€9.99/mo` `€69.99/yr` — torrents, OCH (37 hosts), Usenet (still works, no longer advertised). `1TB` cloud storage. Fair use: `1,000`-point pool, 1 point = 1GiB downloaded (some hosters cost ×2–5). API keys and links work from any IP.
-- [TorBox](https://torbox.app/subscription?referral=74ffa560-7381-4a18-adb1-cef97378c670) - **free tier available** `$3/mo` `$5/mo` `$10/mo` `$33/yr` — torrents, Usenet (Pro only), OCH/web downloads (paid plans). `1/3/5/10` active slots by tier (Free/Essential/Standard/Pro), `10GB/200GB/200GB/1TB` max download size. Free: 10 downloads/month, 24h cooldown, no private torrents. No IP restrictions. Has a [dynamic abuse system](https://support.torbox.app/en/articles/10336778-the-torbox-abuse-system) — usage above the 99th percentile triggers warnings (3 warnings then ban). Abuse floors: Free `5TB/mo`, Essential `10TB/mo`, Standard `20TB/mo`, Pro `30TB/mo`. Cached transfers don't count.
-- [Torrin](https://torrin.app/) - free 3-day trial / `$2.99/mo` `$5.99/mo` `$11.99/mo` — torrents, OCH (1fichier, Rapidgator, Mega), Usenet through your own provider. `1/2/4/8` downloads at a time, `50GB/100GB/250GB/1TB` max size by tier. Built-in Stremio addon, Kodi plugin, WebDAV and browser player. Open source and self-hostable ([GitHub](https://github.com/torrin-app/torrin), 125★). New in 2026.
+- [Cocoleech](https://cocoleech.com/) - `$14.99/31d` `$29.99/90d` `$79.99/yr` (one-time, no auto-renewal) — OCH, magnets, Usenet, includes VPN. Per-hoster daily quotas (listed on its hosts page). Accepts card, PayPal, crypto, Paysafecard.
+- [DASAN](https://dasan.co) - pay-per-GB: `$2.99/35GB` to `$50/2TB`, torrent/Usenet-only `$21/1TB` — torrents, Usenet, OCH (40+ hosts), 600+ video sites. General packs count torrents and Usenet at 30% less volume. No free tier; general packs from `$5.99` add a small daily quota. `100GB` max file, `10-day` file retention. JDownloader plugin.
+- [Deepbrid](https://www.deepbrid.com/) - `€4.50/14d` `€4.99/30d` `€12.99/90d` `€19.99/180d` `€32.99/yr` — torrents, Usenet, OCH (80+ hosts). `50` active torrents, `200GB` max download, unlimited bandwidth. Free tier (5 links/day). VPN allowed for premium. Own Stremio addon with a Usenet mode; 2026 user reports are mixed: the addon and Usenet work well for many, but Rapidgator and K2S stay listed while broken for some, and support is slow to answer.
+- [High-Way](https://high-way.me/) - Basic `€6.99/mo` `€69/yr`, Pro `€9.99/mo` `€99/yr`, Unlimited `€14.99/mo` `€149/yr`; one-time traffic from `€9.99/250GB`, no expiry; free tier — torrents, Usenet (25/50/100 connections by plan), OCH (19 hosts), German TV recorder. Only host downloads count against the monthly `200GB`/`1TB`/fair-use traffic, multiplied by a per-host factor. Without a subscription, one-time traffic is also used for Usenet, torrents and TV, with `10` active transfers and 2-week retention. `500GB`/`1TB`/`2TB` storage, `20`/`40`/`80` active transfers, `300GB` max torrent. WebDAV, API. German-language; sign-ups are open, but some are held for manual review.
+- [premium.to](https://premium.to/) - volume-based `€5/125GB` `€10/300GB` `€25/850GB`, or `€25/1500GB` Usenet + 5-host traffic (no expiration) — torrents, Usenet (4,000 days retention), OCH (8 hosts). Multi-IP and simultaneous sharing allowed. Bitcoin accepted.
+- [Premiumize](https://www.premiumize.me/) - `€9.99/mo` `€69.99/yr` or `$11.99/mo` `$79.99/yr` depending on region, `$179.99/3yr` special (Dec 2026) — torrents, OCH (38 hosts), Usenet (still works, no longer advertised). `1TB` cloud storage. Advertised fair use: `3TB` traffic a month, added at `100GB/day`, up to `1TB` rolls over (some hosters count ×2–5). API keys and links work from any IP.
+- [Simply-Premium](https://simply-premium.com) - `€10/30d` or `€70/360d` (~€5.83/mo) — OCH (19 hosts), Usenet, torrents.
+- [TorBox](https://torbox.app/subscription?referral=74ffa560-7381-4a18-adb1-cef97378c670) - **free tier available** `$3/mo` `$5/mo` `$10/mo` `$33/yr` `$55/yr` `$110/yr` — torrents, Usenet (Pro only), OCH/web downloads (paid plans). `1/3/5/10` active slots by tier (Free/Essential/Standard/Pro), `10GB/200GB/200GB/1TB` max download size. Free: 10 downloads/month, 24h cooldown, no private torrents. No IP restrictions. Has a [dynamic abuse system](https://support.torbox.app/en/articles/10336778-the-torbox-abuse-system) — 15-day usage above a per-plan threshold based on the 99th percentile triggers warnings (3 warnings then ban). Abuse floors: Free `5TB/mo`, Essential `10TB/mo`, Standard `20TB/mo`, Pro `30TB/mo`. Adding cached items doesn't count, but downloading them to your device does.
+- [Torrin](https://torrin.app/) - free 3-day trial / `$2.99/mo` `$5.99/mo` `$11.99/mo` — torrents, OCH (1fichier, Rapidgator, Mega, on Standard and Pro only), Usenet (included on Standard and Pro, own provider on Starter). `1/2/4/8` downloads at a time, `50GB/100GB/250GB/1TB` max size by tier. Built-in Stremio addon, Kodi plugin, WebDAV and browser player. Open source and self-hostable ([GitHub](https://github.com/torrin-app/torrin), 141★). New in 2026.
 - [TransferCloud](https://transfercloud.io) - free (files under 1.5GB) / `$5.99-$15.99/mo` — torrents, Usenet (NZB), direct links, 100+ video sites. `1-10` concurrent downloads, `50GB-2TB` max torrent by tier. Sends files to Google Drive, Dropbox, OneDrive and 25+ other clouds.
 - ~~[Debrider](https://debrider.app)~~ - Free trial / `$4.50/mo` `$10/mo` — torrents, Usenet, OCH. EasyDebrid's successor, same operator. ⚠️ Avoid (Nov 2026): the site still sells plans, but users call both services abandoned (r/EasyDebrid, Mar 2026).
 - ~~[Furk.net](https://furk.net)~~ - `€9.90-€14.90/mo` — torrents, Usenet, streaming. Operating since 2009. ⚠️ Dead (Nov 2026). DNS resolves, but the server times out from Germany (home and datacenter) and from a browser; unreachable since at least May 2026.
 
 ### Supports Torrent Only
-- [PikPak](https://mypikpak.com/) - `$6.3/mo` `$63.99/yr` — torrents, magnets, URLs and social-media links. `10TB` storage, `40TB/mo` cloud download, `4TB/mo` downstream bandwidth. WebDAV, Telegram bot, TV app. Xunlei's overseas rebrand.
-- [put.io](https://put.io/) - `$0.99` 1-day trial / `$9.99/mo` `$99/yr` (100GB) `$19.99/mo` `$199/yr` (1TB) — torrents, direct URLs. `10/50` active transfers, seeds on private trackers to ratio 2 (100GB plan) or 20 (1TB plan). Family sharing on the 1TB plan. No PayPal.
+No file-host unlocking or Usenet. Both also fetch direct URLs.
+
+- [PikPak](https://mypikpak.com/) - `~$8.09/mo` `~$85.63/yr` (Dec 2026, cheaper in some regions) — torrents, magnets, URLs and social-media links. `10TB` storage, `40TB/mo` cloud download, `4TB/mo` downstream bandwidth. WebDAV (Premium only, connected apps get 25% of the monthly traffic), Telegram bot, TV app. Run by PikCloud in Singapore.
+- [put.io](https://put.io/) - `$0.99` 1-day trial / `$9.99/mo` `$99/yr` (100GB) `$19.99/mo` `$199/yr` (1TB) — torrents, direct URLs. `10/50` active transfers, seeds private torrents to ratio 2 or 10 days (100GB plan), or ratio 20 or 14 days (1TB plan), whichever comes first. Family sharing on the 1TB plan. No PayPal.
 
 ### Cloud Torrent Services
-- [Seedr](https://seedr.cc) - free 2GB / `€7.95/mo` (50GB) `€12.95/mo` (500GB) `€19.95/mo` (2TB) — Chrome extension, in-browser player, WebDAV, Plex/Jellyfin/Roku. Over 2M users.
+- [Seedr](https://seedr.cc) - free 2GB / `€3.95/mo` (10GB) `€7.95/mo` (50GB) `€12.95/mo` (500GB) `€19.95/mo` (2TB) — Chrome extension, in-browser player, WebDAV (2TB plan), Plex/Jellyfin/Roku. Over 2M users.
 - [ZbigZ](https://zbigz.com) - free, no sign-up to try / premium (2TB storage, no speed or size limits) — paste a magnet or .torrent, watch in the browser while it downloads or save over HTTPS.
-- [Bitport.io](https://bitport.io) - free 1GB / from `$5/mo` (75GB) to `$15/mo` (1TB), billed yearly — online streaming on every plan, Google Drive sync, API.
-- [Torcomet](https://torcomet.com) - free 2GB / `$39.99/yr` (1000GB) — upload a .torrent or magnet, download via HTTPS.
-- [MultCloud](https://www.multcloud.com) - free 5GB/mo transfer / `$19.99/mo` (100GB) or `$59.99/yr` (1200GB) — "Remote Upload" accepts magnets/.torrent → saves to 30+ cloud services (GDrive/Dropbox/MEGA/OneDrive).
+- [Bitport.io](https://bitport.io) - free 1GB / from `$5/mo` (75GB) to `$15/mo` (1TB), billed yearly — online streaming on every plan, Google Drive and Dropbox sync from the 250GB plan, API.
+- [Torcomet](https://torcomet.com) - free 2GB / `$2.99/mo` (500GB) — upload a .torrent or magnet, download via HTTPS.
+- [MultCloud](https://www.multcloud.com) - free 5GB/mo transfer / `$19.99/mo` (100GB) or `$59.99/yr` (1200GB) — "Remote Upload" accepts magnets/.torrent → saves to 40+ cloud services (GDrive/Dropbox/MEGA/OneDrive).
 - [FilePax](https://filepax.net) - 6GB free trial, up to 10TB premium — PikPak-adjacent (PaxCloud Limited). WebDAV, Telegram bot, auto video transcoding.
-- [SonicBit](https://sonicbit.net) - free 4GB / from `$1.99/mo` (50GB) to `$14.99/mo` (1TB) — cloud torrents with seeding and unlimited traffic on every plan; one-click Plex, Jellyfin, Sonarr and other apps on your storage.
-- [Magnet.diy](https://magnet.diy) - free 2.5GB / `$2.99` (30GB for 3 months), one-time crypto payment — private cloud torrent downloader; your IP never reaches peers.
+- [SonicBit](https://sonicbit.net) - free 4GB / from `$1.99/mo` (50GB) and `$14.99/mo` (1TB) to `$59.99/mo` (10TB) — cloud torrents with seeding and unlimited traffic on every plan; one-click Plex, Jellyfin, Sonarr and other apps on your storage.
+- ~~[Magnet.diy](https://magnet.diy)~~ - private cloud torrent downloader. ⚠️ Dead (Dec 2026). Site announced it was shutting down on 21 November 2026.
 - [TorrentSafe](https://torrentsafe.com) - free (1GB max file) / from `$2.49/mo` (4-year) to `$6.49/mo` — anonymous cloud torrent client, sync to cloud storage.
 
 <details>
   <summary>More cloud torrent services</summary>
 
   - [SonicSeedBox](https://sonicseedbox.com) - free 4GB / from `$2.15` (20GB) to `$14.95` (500GB) — converts torrents to HTTPS DDL, remote upload to Google Drive, OneDrive, Dropbox, pCloud.
-  - [MaxCloudBox](https://maxcloudbox.com) - from `$1/3 days` (20GB) to `$24.68/90 days` — cloud torrent + seedbox, NVMe storage, WebDAV, auto-sync to Google Drive/MEGA.
+  - [MaxCloudBox](https://maxcloudbox.com) - from `$1/3 days` (20GB) to `$48.68/180 days` (150GB) — cloud torrent + seedbox, NVMe storage, WebDAV, connects remote drives (Google Drive, MEGA).
   - ~~[TorSnatch](https://torsnatch.com)~~ - ⚠️ Dead (Nov 2026). Site says "currently unavailable" and points to partner mobile apps.
   - ~~[Megabox](https://megabox.me)~~ - ⚠️ Dead (Nov 2026). Domain now redirects to a gambling site.
-  - ~~[ApexDrive](https://newapexdrive.com)~~ - now redirects to myapexdrive.com, a private photo/file cloud with no torrent or remote download features advertised. ⚠️ Removed (Nov 2026).
+  - ~~[ApexDrive](https://newapexdrive.com)~~ - now redirects to myapexdrive.com, a private photo/file cloud that fetches social media and HTTP links but advertises no torrent support. ⚠️ Removed (Nov 2026).
   - ~~[TorrentDrive](https://torrentdrive.io)~~ - ⚠️ Dead (Nov 2026). Domain no longer resolves.
-  - ~~[CloudPipe](https://cloudpipe.io)~~ - fetches to Google Drive. ⚠️ Dead (404).
+  - ~~[CloudPipe](https://cloudpipe.io)~~ - fetches to Google Drive. ⚠️ Dead (site no longer responds).
   - ~~[ByteBx](https://bytebx.com)~~ - ⚠️ Dead (parked domain).
-  - ~~[FileStream.me](https://filestream.me)~~ - ⚠️ Dead (domain no longer resolves).
-  - ~~[Fuge.it](https://fuge.it)~~ - ⚠️ Dead (410 Gone).
+  - ~~[FileStream.me](https://filestream.me)~~ - ⚠️ Dead (parked domain).
+  - ~~[Fuge.it](https://fuge.it)~~ - ⚠️ Dead (domain no longer resolves).
 </details>
 
 ### Torrent-to-DDL Converters
-- [Webtor.io](https://webtor.io) - free (speed-limited), paid plans for full speed and Vault storage, no registration — stream or download any file in a torrent from the browser, whole torrent as ZIP, WebDAV library, REST API. [Self-hostable](https://github.com/webtor-io/self-hosted).
-- [Instant.io](https://instant.io) - free — WebTorrent in the browser; streams from WebRTC peers only. [Open source](https://github.com/webtorrent/instant.io) (3,598★).
-- [DirectTorrent.me](https://directtorrent.me) - free 15GB/day / paid 100-300GB/day or pay per GB — torrent, magnet and Mega.nz links to direct downloads, in-browser streaming, up to 150GB per torrent.
+- [Webtor.io](https://webtor.io) - free (speed-limited, no registration) / `$18-135/yr` via Patreon (first year `$10.80-81` until 9 Jan 2027) for 20-100 Mbps and 50GB-1TB Vault storage — stream or download any file in a torrent from the browser, whole torrent as ZIP, WebDAV library, REST API. [Self-hostable](https://github.com/webtor-io/self-hosted).
+- [Instant.io](https://instant.io) - free — WebTorrent in the browser; streams from WebRTC peers only. [Open source](https://github.com/webtorrent/instant.io) (3,602★).
+- ~~[DirectTorrent.me](https://directtorrent.me)~~ - torrent, magnet and Mega.nz links to direct downloads. ⚠️ Dead (Dec 2026). Domain registration expired.
 - [Bitso.ir](https://bitso.ir) - paid (by disk space, unlimited traffic) — Iranian service. Torrent to direct link, seedbox for private trackers, remote upload to Google Drive/FTP.
 - ~~[Direct-Torrents](https://direct-torrents.com)~~ - ⚠️ Dead (Nov 2026). Domain now redirects to speedtorrent.com, a torrent index.
 
@@ -131,64 +135,62 @@ Everything here also takes NZBs; most also unlock one-click hosters.
   - [Boxbit.app](https://boxbit.app) - from `€9.99/mo` — 40 hosts incl. K2S, FileJoker, Rapidgator. No published limits. Covers hosters RD doesn't.
   - [CboxEra](https://www.cboxera.com/) - free 25GB/day / `$7/30d` `$13/60d` `$19/90d` (150GB/day) — 50+ hosts.
   - [Cooldebrid](https://cooldebrid.com/) - 63 hosts.
-  - [Daily Leech](https://dailyleech.com/) - free account + premium — fresh daily quota, chat-style downloader.
   - [Debridly](https://debridly.com) - `$1.89/2d` `$3.99/7d` `$7.99/30d` `$18.99/90d` `$49.99/yr` (one-time) — 95 hosts, no torrents. Daily cap per host (e.g. Rapidgator 40GB, Mega 100GB, K2S 3GB); links last 24h. New (domain registered Apr 2026), no reviews yet.
+  - [Debrid.xyz](http://debrid.xyz) - free, 20 hosts. Back online (Dec 2026), plain HTTP only.
   - [DebridItalia](https://www.debriditalia.com/) - 24 hosts. `€21.90/yr` promo.
-  - [GeT24](https://get24.org/) - free account + plans — dozens of hosts, EU servers, pay by BLIK, card or crypto.
-  - [Juba-Get](https://juba-get.com/) - free + premium — 117+ hosts. Running 10+ years.
+  - [GeT24](https://get24.org/) - free 1GiB/day (35 hosts) / Lite `€29.99/mo` (123 hosts) / Pro `€39.99/mo` (154 hosts), both 35GiB/day — EU servers, pay by BLIK, card or crypto.
+  - [Juba-Get](https://juba-get.com/) - free + premium — 118 hosts. Running 10+ years.
   - [Leechall](https://leechall.io/) - paid.
-  - [MultiDebrid](https://multidebrid.com) - `$15/30d` `$100/yr` — 52 hosts.
-  - [MyDebrid](https://mydebrid.com/) - `$9/mo` — dozens of hosts. 7-day refund.
+  - [MultiDebrid](https://multidebrid.com) - `$15/30d` `$100/yr` — 138 hosts.
+  - [MyDebrid](https://mydebrid.com/) - `$9/mo` — 12 hosts listed, 11 of them disabled on its own status page (Dec 2026). 7-day refund.
   - [NeoDebrid](https://neodebrid.com/main) - free account / `€9.99/mo`.
-  - [OnlyDebrid](https://onlydebrid.com) - `$6.99/yr`, 50+ hosts. Very cheap.
+  - [OnlyDebrid](https://onlydebrid.com) - `$6.99/yr`, 50+ hosts. ⚠️ All 5 Trustpilot reviews (Jul-Nov 2026) are 1-star, most saying it took the payment and never activated premium.
   - [Prembox](https://prembox.com) - pay-per-package, 40+ hosts, free test transfer. Running 12+ years.
-  - [RapidGrab](https://rapidgrab.ovh/) - free — 10GB, 1GB max file.
-  - [Simply-Premium](https://simply-premium.com) - from `€5.83/mo`, 19 hosts + Usenet + torrents. Since 2009.
-  - [Storage Portal](https://storage-portal.com) - pay-as-you-go from `$1.50` (5GB), no monthly fee — 50+ hosts. JDownloader support.
+  - [RapidGrab](https://rapidgrab.ovh/) - free, ad-supported — 24 hosts, 2GB max file, 5 links per 3 minutes.
+  - [Storage Portal](https://storage-portal.com) - pay-as-you-go from `$1.50` (5GB), no monthly fee — 30-50+ hosts (its own pages disagree). JDownloader support.
   - [Vecwire](https://get.vecwire.com) - free (5 links/day on free hosts) + premium (Rapidgator, Nitroflare, K2S, Hot4share).
-  - ~~[Ddebrid/Filemium](https://ddebrid.com)~~ - redirects to Filemium. French. ⚠️ Dead.
-  - ~~[Debrid.xyz](https://debrid.xyz)~~ - 40 hosts. Spain-based. ⚠️ Dead.
+  - ~~[Ddebrid/Filemium](https://ddebrid.com)~~ - French. ⚠️ Dead (no longer responds, and its successor Filemium is a parked domain).
   - ~~[EasyBytez](https://easybytez.com)~~ - ⚠️ Dead.
   - ~~[Grab8](https://www.grab8.com/)~~ - ⚠️ Dead (domain for sale).
   - ~~[Linkifier](https://linkifier.com)~~ - `$9.99/mo`, 9+ major hosts. ⚠️ Dead.
   - ~~[MultiShare](https://www.multishare.cz/en/)~~ - Czech. ⚠️ Dead (Nov 2026, domain no longer resolves).
-  - ~~[Prem.link](https://prem.link)~~ - cloud storage + debrid. ⚠️ Domain hijacked.
+  - ~~[Prem.link](https://prem.link)~~ - cloud storage + debrid. ⚠️ Domain hijacked (redirects to ad networks).
   - ~~[Simply Debrid](https://simply-debrid.com/)~~ - pivoted to generic video downloader, no longer a debrid service
-  - ~~[SMOOZED](https://www.smoozed.biz/)~~ - flagged as scam on GitHub/Tarnkappe.info
+  - ~~[SMOOZED](https://www.smoozed.biz/)~~ - ⚠️ Dead (Dec 2026). Site suspended by its host. Trustpilot reviewers had paid for hosts that did not work.
   - ~~[Superloading](https://superloading.com)~~ - 24 hosts. ⚠️ Dead (parked domain).
 </details>
 
-### Regional Multihosters
+### Regional Multihosters & Related Services
 
 <details>
-  <summary>Poland 🇵🇱 — 15+ services (richest non-English ecosystem)</summary>
+  <summary>Poland 🇵🇱 — 14+ services (richest non-English ecosystem)</summary>
 
-  - [Filebit.pl](https://filebit.pl) - 46 hosts. From 7.99 zł, time or transfer-based pricing.
-  - [Rapideo.net](https://rapideo.net) - 57 hosts. 1GB free to start. Since 2009.
-  - [TwojLimit.pl](https://twojlimit.pl) - 60 hosts, from 2 zł, up to 5GB free transfer. Chrome extension, JDownloader support.
+  - [Filebit.pl](https://filebit.pl) - 37 hosts. From 7.99 zł, time or transfer-based pricing.
+  - [Rapideo.net](https://rapideo.net) - 56 hosts. 1GB free to start. Since 2009.
+  - [TwojLimit.pl](https://twojlimit.pl) - 59 hosts, from 2 zł, up to 5GB free transfer. Chrome extension, JDownloader support.
   - [tb7.pl](https://tb7.pl) - 10GB/24h (rolls over up to 40GB), from 4.99 zł. pyLoad plugin support.
   - [Xt7.pl](https://xt7.pl) - 20GB/24h (rolls over up to 80GB), from 29.99 zł. Built on tb7's infrastructure.
-  - [Nopremium.pl](https://nopremium.pl) - 57+ hosts, 1GB on sign-up, transfer from 2.99 zł (2GB). Synology plugin.
+  - [Nopremium.pl](https://nopremium.pl) - 56 hosts, 1GB on sign-up, transfer from 2.99 zł (2GB). Synology plugin.
   - [Rapids.pl](https://rapids.pl) - transfer packs from 2 zł (5GB).
   - [RapidTraffic.pl](https://rapidtraffic.pl)
   - [Pobierz.biz](https://pobierz.biz)
-  - [Rapidox.pl](https://rapidox.pl) - pay per transfer, no account fees. Only 30% of transfer counted 02:00-08:00.
+  - [Rapidox.pl](https://rapidox.pl) - pay per transfer, no account fees. From 02:00 to 08:00 only 30% of transfer counts on most hosts.
   - [Zapisz.se](https://zapisz.se) - pay only for the GB you use, per-host rates shown before download.
   - [Pliko.pl](https://pliko.pl)
   - [Rapidb.it](https://rapidb.it) - 10 hosts.
   - [DropX](https://dropx.to) - 7 hosts.
-  - [Turbix.pl](https://turbix.pl)
+  - [Turbix.pl](https://turbix.pl) - ⚠️ 403 from its web host everywhere tried (Dec 2026), so unconfirmed.
   - [Rapids24.pl](https://rapids24.pl)
   - ~~[RapidGrab.pl](https://rapidgrab.pl)~~ - now redirects to Rapideo.net.
-  - ~~Fastfiles.pl~~ - ⚠️ Dead.
-  - ~~Easyfiles.pl~~ - ⚠️ Dead.
+  - ~~Fastfiles.pl~~ - now redirects to Zapisz.se.
+  - Easyfiles.pl - ⚠️ 403 from its web host everywhere tried (Dec 2026), so unconfirmed.
 </details>
 
 <details>
   <summary>Czech Republic 🇨🇿</summary>
 
   - [Esoubory.cz](https://esoubory.cz) - JDownloader support
-  - ~~[Superload.cz](https://superload.cz)~~ - partners with Webshare, Fastshare, Edisk, Turbobit. ⚠️ Dead (410 Gone).
+  - ~~[Superload.cz](https://superload.cz)~~ - partners with Webshare, Fastshare, Edisk, Turbobit. ⚠️ Dead (no longer responds).
   - ~~[Stahomat.cz](https://stahomat.cz)~~ - ⚠️ Dead (domain no longer resolves).
   - ~~[Multishare.cz](https://multishare.cz)~~ - JDownloader + pyLoad support. ⚠️ Dead (domain no longer resolves).
 </details>
@@ -197,13 +199,13 @@ Everything here also takes NZBs; most also unlock one-click hosters.
   <summary>Brazil 🇧🇷</summary>
 
   - [Baixarpremium.net](https://baixarpremium.net)
-  - [ComprarPremium](https://comprarpremium.com) - sister site of Baixar Premium.
-  - [Conexaomega.com](https://conexaomega.com) - 26 hosts.
+  - [ComprarPremium](https://comprarpremium.com) - premium accounts for 37 hosts.
+  - [Conexaomega.com](https://conexaomega.com) - claims 26 hosts, but its list is mostly defunct ones (Hotfile, Netload, Megashares).
   - [SuperLinksBR](https://superlinksbr.com) - 20+ hosts. From R$7.90.
   - [Contas Turbo](https://contasturbo.com) - 20+ hosts, one plan. Chrome extension.
   - [Links Premium](https://linkspremium.com.br) - 45+ hosts. From R$39.90.
   - ~~[Libera Premium](https://liberapremium.com)~~ - ⚠️ Dead (Nov 2026, domain expired).
-  - ~~[Megarapido.net](https://megarapido.net)~~ - ⚠️ Dead.
+  - [Megarapido.net](https://megarapido.net) - ⚠️ Down: says it is being updated (503, Dec 2026).
   - ~~[Multivip.net](https://multivip.net)~~ - ⚠️ Dead.
   - ~~[Superdown.com.br](https://superdown.com.br)~~ - JDownloader support. ⚠️ Dead (domain now serves a webmail login).
 </details>
@@ -211,58 +213,58 @@ Everything here also takes NZBs; most also unlock one-click hosters.
 <details>
   <summary>Other Regional</summary>
 
-  - [Transload.me](https://transload.me) 🇷🇺 - primary Russian debrid, 20 hosts.
+  - [Transload.me](https://transload.me) 🇷🇺 - Russian multihoster, 20+ hosts.
   - [Linksvip.net](https://linksvip.net) 🇻🇳 - Fshare, 4share and more.
-  - [Fshare](https://fshare.vn) 🇻🇳 - #1 Vietnamese file hosting. FPT Telecom-owned. VIP from `$2.40/mo`.
-  - [4share.vn](https://4share.vn) 🇻🇳 - Vietnamese file sharing, now pitched as backup storage; site says the service is being upgraded.
-  - [Coc Coc Browser](https://coccoc.com) 🇻🇳 - only Asian browser with native torrent downloading built in.
-  - [ShareBox](https://sharebox.co.kr) 🇰🇷 - Korean webhard (paid file sharing) in cloud torrent discussions.
-  - [Webhard](https://webhard.co.kr) 🇰🇷 - paid file hosting (웹하드). Korean-unique model.
+  - [Fshare](https://fshare.vn) 🇻🇳 - Vietnamese file hosting, FPT Telecom-owned. Closed to new sign-ups and no longer sells its 90-, 365- and 730-day VIP plans (since mid-2026). Becomes FshareStorage, a private storage service without free accounts, on 1 Jan 2027.
+  - [4share.vn](https://4share.vn) 🇻🇳 - Vietnamese file sharing, now pitched as private backup storage. Stopped selling VIP storage and sharing plans on 1 Jul 2026.
+  - [Coc Coc Browser](https://coccoc.com) 🇻🇳 - Vietnamese browser with torrent downloading built in.
+  - [ShareBox](https://sharebox.co.kr) 🇰🇷 - Korean webhard (paid file sharing).
+  - [Webhard](https://webhard.co.kr) 🇰🇷 - LG U+'s paid business cloud storage (웹하드), not a content-sharing site.
   - ~~[Fastix.ru](https://fastix.ru) 🇷🇺~~ - JDownloader support. ⚠️ Dead (domain for sale).
   - ~~[TotalDebrid](https://totaldebrid.org) 🇫🇷~~ - ⚠️ Dead (parked domain).
-  - ~~[Abracadebrid](https://abracadebrid.com) 🇫🇷~~ - ⚠️ Dead (410 Gone).
+  - ~~[Abracadebrid](https://abracadebrid.com) 🇫🇷~~ - ⚠️ Dead (no longer responds).
   - ~~[ExtreamRapid](https://extreamrapid.com)~~ - ⚠️ Dead (parked domain).
   - ~~[Tenlua](https://tenlua.vn) 🇻🇳~~ - ⚠️ Dead.
 </details>
 
 ### Chinese Cloud Torrent Services
 
-PikPak is widely reported to be a Xunlei spin-off for overseas markets (Xunlei has never confirmed it). The Chinese "offline download" (离线下载 / 云下载 / 云添加) ecosystem is massive and largely unknown in Western debrid circles. Most of these need a mainland phone number and Chinese payment.
+PikPak is widely reported to be a Xunlei spin-off for overseas markets (no public confirmation from Xunlei). The Chinese "offline download" (离线下载 / 云下载 / 云添加) ecosystem is massive and largely unknown in Western debrid circles. Most of these need a mainland phone number and Chinese payment.
 
 <details>
   <summary>Chinese services</summary>
 
-  - [115](https://115.com) - free 15GB, no cloud download / `¥300/yr` (~$42) VIP, no storage / `¥500/yr` (~$70) VIP + 50TB permanent — "King of offline downloads." Annual VIP gets 1,500 cloud downloads/mo, up to 500GB each. Needs Chinese phone.
-  - [Xunlei Cloud](https://pan.xunlei.com) - free 10GB, 0-3 cloud adds/day / Super Member `¥360/yr` (~$50) list — 10TB, 500 cloud adds/day, 2TB/mo fast retrieval. China's largest P2P network. Login accepts international numbers.
-  - [Guangya Cloud (光鸭云盘)](https://www.guangyapan.com) - free 2TB / from `¥480/yr` (~$67) list, `¥108` first year at launch — Xunlei's new drive (2026). Batch cloud-add of magnet, ed2k and HTTP links (3/day free), up to 500TB on paid plans. SMS login with a mainland number only.
-  - [Quark](https://pan.quark.cn) - free 10GB (throttled) / SVIP up to 6TB — Alibaba-owned. Magnet, ed2k and .torrent offline download. Needs Chinese (+86) phone.
-  - [Baidu Pan](https://pan.baidu.com) - 2TB free, SVIP `¥298/yr` (~$42) list (5TB) — largest user base. Cloud add (离线下载) of links and torrents; free users earn adds by watching ads. Severely throttled on free.
-  - [BitQiu](https://pan.bitqiu.com) - free 20GB, no cloud download / SVIP `¥298/yr` (~$42), 6TB — "Southern 115." Cloud download is members-only (not on iOS).
-  - [123 Cloud](https://123pan.com) - free 2TB "standard" + 50GB "professional" space, 10GB/mo download traffic / VIP 18TB, SVIP 98TB — no speed cap for anyone. HTTP and magnet offline download. WebDAV.
-  - [Weiyun](https://weiyun.com) - free 5GB, no offline download / SVIP `¥30/mo` (~$4), 6TB — Tencent. 40-75 offline downloads/day (links or .torrent) for SVIP; not on iOS.
-  - [TeraBox](https://terabox.com) - 1TB free — Baidu international. Remote upload (magnet/torrent) removed in 2023, with no plans to return.
+  - [115](https://115.com) - free 15GB, no cloud download / `¥300/yr` (~$45) VIP, no extra storage / `¥500/yr` (~$75) VIP + 15TB (5TB outside promotions) — "King of offline downloads." Annual VIP is sold with 1,500 cloud downloads/mo, up to 500GB each, but new buyers report getting 500 (Dec 2026). Needs Chinese phone.
+  - [Xunlei Cloud](https://pan.xunlei.com) - free 10GB, a few cloud adds / cloud-only member `¥198/yr` (~$30), 10TB, 500 cloud adds/day, 2TB/mo retrieval / annual Super Member `¥264/yr` (~$39), 12TB, 1,000 cloud adds/day, 10TB/mo — China's largest P2P network. Login accepts international numbers.
+  - [Guangya Cloud (光鸭云盘)](https://www.guangyapan.com) - free 2TB / `¥258/yr` auto-renewing (~$39), first year `¥108` (~$16) for new or `¥188` (~$28) for existing customers — Xunlei's new drive (2026). Batch cloud-add of magnet, ed2k and HTTP links (3/day free, 1,000/day paid), up to 500TB on paid plans. SMS login with a mainland number only.
+  - [Quark](https://pan.quark.cn) - free 10GB (throttled) / SVIP `¥198/yr` (~$30), 8TB / SVIP+ `¥258/yr` (~$39), 10TB — Alibaba-owned. Magnet, ed2k and .torrent offline download. Needs Chinese (+86) phone.
+  - [Baidu Pan](https://pan.baidu.com) - free space reportedly 10-200GB for new accounts, no longer 2TB / SVIP `¥298/yr` (~$45) list (5TB, 1,000 cloud adds/day) — largest user base. Cloud add (离线下载) of links and torrents; free users earn adds by watching ads. Severely throttled on free.
+  - [BitQiu](https://pan.bitqiu.com) - free 20GB, no cloud download / SVIP `¥298/yr` (~$45), 6TB — "Southern 115." Cloud download is members-only (not on iOS).
+  - [123 Cloud](https://123pan.com) - free tier cut in Dec 2026: 20GB/mo of uploads the service does not already store, and free downloads only from 02:00 to 09:00 China time for files you uploaded yourself / `¥164.9/yr` (~$25, 10TB) to `¥329.9/yr` (~$49, 50TB) — no speed cap for anyone. HTTP and magnet offline download with a 1-3TB/mo quota. WebDAV on the 50TB plan.
+  - [Weiyun](https://weiyun.com) - free 5GB, no offline download / SVIP `¥30/mo` (~$4.50) `¥208/yr` (~$31), 6TB — Tencent. 40-75 offline downloads/day (links or .torrent) for SVIP; not on iOS.
+  - [TeraBox](https://terabox.com) - up to 1TB free — Baidu international. Remote upload (magnet/torrent) removed in 2023, with no plans to restore it soon.
   - ~~[Guangniao](https://pan.gny.net)~~ - ⚠️ Dead (Oct 2026). Database breached and wiped; the company is closing and offering partial refunds.
 </details>
 
 ### Free Premium Link Generators
 
-> **Scam Warning:** MaxDebrid, HotDebrid, YouDebrid, OkDebrid and AnyDebrid all pitch "free unlimited premium links" (100+ hosts). Trustpilot reviewers describe the same routine on each: page after page of ads, then a file of the right size that will not open. DebridLeech and PrimeLeech share one 228-host template; their reviewers report fake human verification and offer walls with no file at the end. Avoid them all.
+> **Scam Warning:** MaxDebrid, HotDebrid, YouDebrid, OkDebrid and AnyDebrid all pitch "free unlimited premium links" (100+ hosts). Trustpilot reviewers of HotDebrid, OkDebrid and AnyDebrid describe the same routine: page after page of ads, then a file of the right size that will not open. MaxDebrid and YouDebrid run the same layout, and their only reviews call them fake or a scam. DebridLeech and PrimeLeech share the same 229-host list; DebridLeech reviewers report fake human verification and offer walls with no file at the end. Avoid them all.
 
 <details>
   <summary>Free PLGs</summary>
 
-  - [World-Debrid](https://world-debrid.com) 🇫🇷 - free, 70+ hosts plus torrents/magnets.
+  - [World-Debrid](https://world-debrid.com) 🇫🇷 - free for 1 link/month, then `€2.79/mo` — claims 70+ hosts plus torrents/magnets.
   - [MixDebrid](https://mixdebrid.com) - 100+ hosts. Refuses non-residential IPs (VPN/datacenter).
-  - [UploadedPremiumLink](https://www.uploadedpremiumlink.net) - free ad-supported, 15GB/day traffic. IP-locked links.
-  - [JetLeech](https://jetleech.net) - 42 hosts, 1GB, 40/day
-  - [GigaLeecher](https://gigaleecher.com) - Uploaded, Rapidgator, DepositFiles, FileFactory and more.
-  - [AlemdarLeech](https://alemdarleech.net) - Turkish CBox.
+  - ~~[UploadedPremiumLink](https://www.uploadedpremiumlink.net)~~ - no longer a link generator (Dec 2026). Now a Google Drive backup and cloud-to-cloud transfer service.
+  - [JetLeech](https://jetleech.net) - advertises 41 plugins; its status page lists 26, of which 6 are open to free users at 5 links per host every 4 hours (Dec 2026).
+  - [GigaLeecher](https://www.gigaleecher.com) - Rapidgator, DepositFiles, FileFactory and more.
+  - [AlemdarLeech](https://alemdarleech.net) - CBox chat generator, VIP `$7.99/30d` to `$58.99/375d`.
   - [Leech Space](https://leech.space) - directory/PLG
-  - [TurkDown](https://turkdown.com) - 33 hosts, free, torrent section. Hoster list outdated (includes defunct hosts).
-  - [VNZLeech](https://vnzleech.com) - 43 hosts, 10GB — Vietnamese.
-  - [KingOfDown](https://kingofdown.com) - 21 hosts, 2GB, 3hr cooldown.
-  - [MultiLeech](https://multileech.net) - CBox, 20 hosts.
-  - [PremiumLinkGenerator.com](https://premiumlinkgenerator.com) - free. The bare domain bounces through a vk.com redirect to ww.premiumlinkgenerator.com.
+  - [TurkDown](https://turkdown.com) - free, torrent section. Answered 403 on every network tried (Dec 2026).
+  - ~~[VNZLeech](https://vnzleech.com)~~ - Vietnamese. ⚠️ Dead (Dec 2026). Domain now redirects to MultiDebrid.
+  - [KingOfDown](https://kingofdown.com) - free, ad-supported. Site dated 2014, host list mostly defunct.
+  - [MultiLeech](https://multileech.net) - CBox. Answering 503 in Dec 2026.
+  - ~~[PremiumLinkGenerator.com](https://premiumlinkgenerator.com)~~ - ⚠️ Scam. Trustpilot reviewers (Sep and Nov 2026) got only corrupted files. The bare domain bounces through a vk.com redirect to ww.premiumlinkgenerator.com.
   - ~~[AnyDebrid](https://anydebrid.com/)~~ - see the scam warning above.
   - ~~[DebridLeech](https://debridleech.com)~~ - see the scam warning above.
   - ~~[PrimeLeech](https://primeleech.com)~~ - see the scam warning above.
@@ -271,7 +273,6 @@ PikPak is widely reported to be a Xunlei spin-off for overseas markets (Xunlei h
   - ~~[Debrid-File](https://debrid-file.com)~~ - ⚠️ Dead (Nov 2026, parked domain).
   - ~~[HyperDebrid](https://hyperdebrid.com)~~ - ⚠️ Dead (Nov 2026, domain for sale).
   - ~~[Downloader.guru](https://downloader.guru)~~ - ⚠️ Dead (Nov 2026, domain no longer resolves).
-  - ~~[Prem](https://prem.link)~~ - 80+ hosts. ⚠️ Domain hijacked (redirects to ad networks).
   - ~~[BackupPremium](https://backuppremium.com)~~ - 50+ hosts. ⚠️ Dead.
   - ~~[Uppremium](https://uppremium.link)~~ - 50+ hosts, 5GB, 5/day. ⚠️ Dead.
   - ~~[PremiumLeech](https://premiumleech.eu)~~ - 3 hosts, 1GB. ⚠️ Dead.
@@ -279,24 +280,24 @@ PikPak is widely reported to be a Xunlei spin-off for overseas markets (Xunlei h
 </details>
 
 ### Self-Hosted Cloud Torrent
-Deploy on any VPS to run your own cloud torrent service. Free (open source) — only pay for hosting.
+Run your own cloud torrent service on a VPS or at home. Most are open source; check each project for its license and extra needs, such as a VPN or storage.
 
-- [TorrServer](https://github.com/YouROK/TorrServer) - (3,185★) Go — torrent stream server: play files while they download, through the web UI, players or Smart TVs. Optional DLNA server. Builds for Linux, Windows, macOS and Android; Docker.
-- [Cloud Torrent](https://github.com/jpillora/cloud-torrent) - (6,247★) Go — self-hosted remote torrent client: add magnets or .torrent files, download to the server, browse and stream the files over HTTP. Built-in torrent search. 2025–26 ground-up rewrite (Vue 3 UI, single binary); Linux, macOS and Windows binaries.
-- [Webtor (self-hosted)](https://github.com/webtor-io/self-hosted) - (718★) all-in-one Docker image of webtor.io — direct download links for any file in a torrent, instant audio/video streaming, whole torrent as ZIP, personal library, OpenSubtitles, Stremio addon.
-- [Torrin](https://github.com/torrin-app/torrin) - (125★) Go — open-source debrid you host yourself: add a magnet, NZB or hoster link and stream it over HTTPS; downloads run behind a VPN and land in S3-compatible storage. Stremio addon, WebDAV, web UI, RSS. Hosted instance at [torrin.app](https://torrin.app).
-- [BitPlay](https://github.com/aculix/bitplay) - (1,717★) Go — stream video from magnets or .torrent files in the browser. MKV remuxed on the fly, audio track picker, subtitles, SOCKS5 proxy, Prowlarr/Jackett search, optional basic auth. Docker.
-- [RapidBay](https://github.com/hauxir/rapidbay) - (903★) Python — search via Jackett/Prowlarr, pick a file, and it downloads and converts it to play in any browser or cast to Chromecast/Apple TV. Kodi support, automatic subtitles and disk cleanup.
-- [peerflix-server](https://github.com/asapach/peerflix-server) - (1,313★) Node.js — streaming torrent client with a web UI. Docker.
-- [Seedbox Lite](https://github.com/hotheadhacker/seedbox-lite) - (4,533★) Node.js/React — Netflix-style torrent streaming UI with instant playback. Docker. Non-commercial license.
-- [Torranor](https://github.com/Zhoros/Torranor) - (80★) Go — downloads a torrent on the server and streams it straight to your browser as a normal download; seeds for a set time, then deletes the files. Docker.
-- [Exatorrent](https://github.com/varbhat/exatorrent) - (1,967★) Go — self-hostable torrent client with web UI; stream files in the browser or a media player. Archived (May 2025).
-- [Simple Torrent](https://github.com/boypt/simple-torrent) - (975★) Go — fork of Cloud Torrent with RSS and a mobile-friendly UI. Archived (Jul 2024); Cloud Torrent above is maintained again.
-- [Autolycus](https://github.com/algofly-oss/autolycus) - (39★) Seedr-style web app: your server downloads the torrent, then you stream or download the files from the browser, including zipped folders. FTP browsing. Docker. (Earlier repo: [imneonizer/autolycus](https://github.com/imneonizer/autolycus), 136★, last push Feb 2025.)
+- [TorrServer](https://github.com/YouROK/TorrServer) - (3,344★) Go — torrent stream server: play files while they download, through the web UI, players or Smart TVs. Optional DLNA server. Builds for Linux, Windows, macOS and Android; Docker.
+- [Cloud Torrent](https://github.com/jpillora/cloud-torrent) - (6,251★) Go — self-hosted remote torrent client: add magnets or .torrent files, download to the server, browse and stream the files over HTTP. Built-in torrent search. 2026 ground-up rewrite (Vue 3 UI, single binary); Linux, macOS and Windows binaries (prereleases so far, Dec 2026).
+- [Webtor (self-hosted)](https://github.com/webtor-io/self-hosted) - (753★) all-in-one Docker image of webtor.io — direct download links for any file in a torrent, instant audio/video streaming, whole torrent as ZIP, personal library, OpenSubtitles, Stremio addon.
+- [Torrin](https://github.com/torrin-app/torrin) - (141★) Go — open-source debrid you host yourself: add a magnet, NZB or hoster link and stream it over HTTPS; downloads run behind a VPN and land in S3-compatible storage. Stremio addon, WebDAV, web UI, RSS. Hosted instance at [torrin.app](https://torrin.app).
+- [BitPlay](https://github.com/aculix/bitplay) - (1,727★) Go — stream video from magnets or .torrent files in the browser. MKV remuxed on the fly, audio track picker, subtitles, SOCKS5 proxy, Prowlarr/Jackett search, optional basic auth. Docker.
+- [RapidBay](https://github.com/hauxir/rapidbay) - (914★) Python — search via Jackett/Prowlarr, pick a file, and it downloads and converts it to play in any browser or cast to Chromecast/Apple TV. Kodi support, automatic subtitles and disk cleanup.
+- [peerflix-server](https://github.com/asapach/peerflix-server) - (1,315★) Node.js — streaming torrent client with a web UI. Docker.
+- [Seedbox Lite](https://github.com/hotheadhacker/seedbox-lite) - (4,531★) Node.js/React — Netflix-style torrent streaming UI with instant playback. Docker. Non-commercial license.
+- [Torranor](https://github.com/Zhoros/Torranor) - (83★) Go — downloads a torrent on the server and streams it straight to your browser as a normal download; seeds for a set time, then deletes the files. Docker.
+- [Exatorrent](https://github.com/varbhat/exatorrent) - (1,964★) Go — self-hostable torrent client with web UI; stream files in the browser or a media player. Archived (May 2025).
+- [Simple Torrent](https://github.com/boypt/simple-torrent) - (967★) Go — fork of Cloud Torrent with RSS and a mobile-friendly UI. Archived (Jun 2023); Cloud Torrent above is maintained again.
+- [Autolycus](https://github.com/algofly-oss/autolycus) - (40★) Seedr-style web app: your server downloads the torrent, then you stream or download the files from the browser, including zipped folders. FTP browsing. Docker. (Earlier repo: [imneonizer/autolycus](https://github.com/imneonizer/autolycus), 137★.)
 
 ### Hosting Providers (VPS, Seedbox..)
 
-- [ElfHosted](https://elfhosted.com/) - from `$9/mo`, 7-day trials for `$1` — managed Stremio addons with bundled TorBox and Usenet accounts (from `$9/mo`), full Plex/Jellyfin/Emby stacks with debrid storage (from `$19/mo`), and standalone [Zurg](https://store.elfhosted.com/product/zurg/) (`$19/mo`) or NzbDav (`$9/mo`). The old "Infinite Streaming" bundle is discontinued.
+- [ElfHosted](https://elfhosted.com/) - 7-day trials for `$1` — managed Stremio addons (from `$6/mo`, or from `$9/mo` with bundled TorBox and Usenet accounts, several going to `$12/mo` in Jan 2027), full media stacks with debrid storage (Jellyfin from `$24/mo`, Plex or Emby from `$39/mo`), and standalone [Zurg](https://store.elfhosted.com/product/zurg/) (`$19/mo`). NzbDav is an add-on for those stacks (`$9/mo`, `$12/mo` from Jan 2027). The old "Infinite Streaming" bundle is discontinued.
 
 ## *Arr Stack & Automation
 - [rdt-client](https://github.com/rogerfar/rdt-client) - (1,599★) Drop-in torrent client replacement for *arr. Implements a fake qBittorrent API so you can hook up Sonarr, Radarr or Couchpotato, and downloads finished files to your machine. Supports RD, AllDebrid, Premiumize, TorBox, Debrid-Link and HIGHWAY; NZBs on TorBox, Premiumize and HIGHWAY.
