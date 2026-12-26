@@ -469,6 +469,7 @@ Deploy on any VPS to run your own cloud torrent service. Free (open source) — 
 - [jfresolve](https://github.com/vicking20/jfresolve) - (40★) Jellyfin plugin (12.4+) that adds TMDB movies and shows to your library and plays them through a Stremio addon (AIOStreams, Torrentio, Comet...) with your debrid key. Nothing is downloaded; resumes when the debrid host drops the connection.
 - [Synology Put.io](https://github.com/barisariburnu/synology-putio) - (23★) File host module for Synology Download Station: downloads files, MP4 conversions and zip streams from your put.io account to the NAS.
 - [AioFin](https://github.com/tweakapps/aiofin) - (13★) AIOStreams with a Jellyfin-compatible API, so Infuse, SenPlayer and other Jellyfin apps see your AIOStreams catalogs as libraries and play straight from the debrid or Usenet link. Nothing is transcoded; progress is kept per profile. Docker image replaces the AIOStreams one.
+- [StreamBridge for Plex](https://streambridgeforplex.com/) - macOS app that puts Stremio catalogs, the Plex Watchlist and your Stremio library into Plex as collections, streamed from your own debrid account with no Zurg, rclone or Docker. Works with Real-Debrid, TorBox, AllDebrid, Premiumize, Debrid-Link, EasyDebrid, Offcloud, PikPak, Debrider and Torrin. Closed source, with a free version (no time limit) and a one-time Pro upgrade.
 
 ## File System
 - [rclone](https://github.com/rclone/rclone) - (60,776★) a command-line program to mount cloud storage providers to your computer (like Dropbox)
