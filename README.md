@@ -583,95 +583,95 @@ Run your own cloud torrent service on a VPS or at home. Most are open source; ch
   - [GODsend 360](https://github.com/ghostyshell/GODSend-360) - (34★) Xbox 360 game manager for the Aurora dashboard: a desktop backend fetches games, converts ISOs to GOD and sends them over FTP. RD or TorBox can fetch the torrents first for faster downloads.
 </details>
 
-## Browser Extensions
-- [Magnetar](https://github.com/ArrCee76/magnetar) - (91★) [Firefox](https://addons.mozilla.org/firefox/addon/magnetar/)+[Chrome](https://chromewebstore.google.com/detail/magnetar/cllbehlfiahgijdojkopgnnmcoenhlla). Hash detect → RD, TorBox, AllDebrid, Premiumize, RDT Client or a local client. Popup blocker.
+## Browser & Desktop Extensions
+- [Magnetar](https://github.com/ArrCee76/magnetar) - (94★) [Firefox](https://addons.mozilla.org/firefox/addon/magnetar/)+[Chrome](https://chromewebstore.google.com/detail/magnetar/cllbehlfiahgijdojkopgnnmcoenhlla). Hash detect → RD, TorBox, AllDebrid, Premiumize, RDT Client or a local client. Popup blocker.
 - [AllDebrid Extension](https://chromewebstore.google.com/detail/alldebrid-extension/mdjbgnpehbhpibonmjjjbjaoechnlcaf) - Official. Chrome (40,000 users)/[Firefox](https://addons.mozilla.org/firefox/addon/alldebrid-addon/).
 - [Debrid-Link Extension](https://chromewebstore.google.com/detail/debrid-link/nfdhjpliieckopfcpeglebihglikgojn) - Official. Chrome (10,000 users)/[Firefox](https://addons.mozilla.org/firefox/addon/debrid-link-plugin/).
 - [Real Debrid Download Manager](https://chromewebstore.google.com/detail/khglpdagpjepfkjnnjcpiciekjoailhf) - Chrome (10,000 users)/[Firefox](https://addons.mozilla.org/firefox/addon/real-debrid-download-manager/). Send torrents to RD and download the results.
-- [NZBDonkey](https://github.com/Tensai75/NZBDonkey) - (119★) Chrome/Firefox. Grabs NZBs and sends them to TorBox, Premiumize, SABnzbd, NZBGet and others.
+- [NZBDonkey](https://github.com/Tensai75/NZBDonkey) - (122★) Chrome/Firefox. Grabs NZBs and sends them to TorBox, Premiumize, SABnzbd, NZBGet and others.
 - [Mega-Debrid Extension](https://chromewebstore.google.com/detail/gakkobdjiifadnllomenhnpojjdaoaad) - Official. Chrome (4,000 users)/[Firefox](https://addons.mozilla.org/firefox/addon/mega-debrid-plugin/). Unrestricts links through Mega-Debrid.
 - [TorBox Control](https://chromewebstore.google.com/detail/ofjikipldidgfpjchdgnfbaklkbkfkgf) - Chrome/[Firefox](https://addons.mozilla.org/firefox/addon/torbox-downloader/). Send URLs, magnets and NZBs to TorBox and manage the queue. Third-party.
-- [Debrid Media Manager Extension](https://github.com/debridmediamanager/browser-extension) - (10★) Chrome/[Firefox](https://addons.mozilla.org/firefox/addon/debrid-media-manager/) (1,481 users)/userscript. Debrid Media Manager buttons on IMDb, Trakt and other movie and TV sites.
+- [Debrid Media Manager Extension](https://github.com/debridmediamanager/browser-extension) - (10★) Chrome/[Firefox](https://addons.mozilla.org/firefox/addon/debrid-media-manager/) (1,339 users)/userscript. Debrid Media Manager buttons on IMDb, Trakt and other movie and TV sites.
 - [Real-Debrid Manager](https://addons.mozilla.org/firefox/addon/real-debrid-manager/) - Firefox/[Chrome](https://chromewebstore.google.com/detail/jjbadgfkgdiegemfoelphaeknpkcofjn). Manage RD torrents and links, bulk-copy links, MyJDownloader. Source now private ([issue tracker](https://github.com/techstacktony/real-debrid-manager-public)).
-- [RD Chrome Extension](https://github.com/JDevlieghere/Real-Debrid) - (31★) Chrome. Unmaintained since 2019.
-- [RD Safari Extension](https://github.com/ClosestStorm/MacOS-iOS-Real-Debrid-Safari-Extension) - (15★) Safari Mac/iOS. Unmaintained since 2022.
-- [Magnet-to-RD](https://github.com/Pahiro/Magnet-to-RD) - (21★) Userscript. Send magnets to RD from any page, skip duplicates, pick file types.
+- ~~[RD Chrome Extension](https://github.com/JDevlieghere/Real-Debrid)~~ - (31★) Chrome. ⚠️ Dead (Dec 2026). Gone from the Chrome Web Store, and Chrome no longer runs Manifest V2 extensions. Unmaintained since 2019.
+- [RD Safari Extension](https://github.com/ClosestStorm/MacOS-iOS-Real-Debrid-Safari-Extension) - (16★) Safari Mac/iOS. Unmaintained since 2022.
+- [Magnet-to-RD](https://github.com/Pahiro/Magnet-to-RD) - (22★) Userscript. Send magnets to RD from nyaa.si, skip duplicates, filter file types by editing the script.
 - [DMM Res Sections](https://github.com/Woahai321/dmm-res-sections) - (7★) Chrome. Resolution sections for DMM. Unmaintained since 2024.
 - [RD Utils](https://github.com/LOCKhart07/real-debrid-utils) - (5★) [Firefox](https://addons.mozilla.org/firefox/addon/real-debrid-utilities/). "Get All Links" button on RD's downloader page.
 - [RD Tools](https://github.com/SlothEater/Real-Debrid-Tools) - (5★) Chrome. Magnet context menu backed by a local helper app. Unmaintained since 2023.
 - [RD VLC Extension](https://github.com/siddmo/real_debrid_vlc_extension) - (0★) VLC extension for macOS: paste a magnet and it plays the largest file through RD, reusing torrents already in your cloud.
 - [RD Magnet](https://github.com/sarkivs/RD_Magnet) - (0★) Unpacked Chrome extension. Click or right-click a magnet or .torrent to send it to RD: all files, video only, or pick files.
-- [RD Raycast](https://www.raycast.com/Yamen/real-debrid-manager) - macOS Raycast extension (864 installs). Add torrents or links, view downloads, torrents and traffic. No feature updates since its 2023 release.
-- [TorBox Raycast](https://www.raycast.com/baradusov/torbox) - macOS Raycast extension. Search downloads, add torrents and web downloads.
-- [DMM Top Filter Buttons](https://greasyfork.org/scripts/546847-dmm-top-filter-buttons-stable-cached) - Userscript (143 installs). One-click DMM filters: instantRD, Cached, 4K, 1080p, 720p, Dolby Vision, HDR, Remux.
+- [RD Raycast](https://www.raycast.com/Yamen/real-debrid-manager) - macOS Raycast extension (908 installs). Add torrents or links, view downloads, torrents and traffic. No feature updates since its 2023 release.
+- [TorBox Raycast](https://www.raycast.com/baradusov/torbox) - macOS and Windows Raycast extension. Search downloads, add torrents and web downloads.
+- [DMM Top Filter Buttons](https://greasyfork.org/scripts/546847-dmm-top-filter-buttons-stable-cached) - Userscript (146 installs). One-click DMM filters: instantRD, Cached, 4K, 1080p, 720p, Dolby Vision, HDR, Remux. Its buttons no longer appear since DMM's Dec 2026 layout change.
 - [PikPak Extension](https://chromewebstore.google.com/detail/ohpgjiplhigpfcioaeakjfjnkbgjpgbl) - Official. Chrome (100,000 users). Save links and magnets to your PikPak drive.
-- [Deepbrid Extension](https://chromewebstore.google.com/detail/ampccappllebdaplacfcopfdgofmohmh) - Official. Chrome (819 users)/[Firefox](https://addons.mozilla.org/firefox/addon/deepbrid-browser-extension/). Detects supported links, manages downloads. Premium only.
-- [PikPak Enhancement Master](https://github.com/digbug82/PikPak_Enhancement_Master) - (403★) Userscript for PikPak web: drive-wide search, advanced path bar, batch operations, mobile layout. Chinese/English.
+- [Deepbrid Extension](https://chromewebstore.google.com/detail/ampccappllebdaplacfcopfdgofmohmh) - Official. Chrome (1,000 users)/[Firefox](https://addons.mozilla.org/firefox/addon/deepbrid-browser-extension/). Detects supported links, manages downloads. Premium only.
+- [PikPak Enhancement Master](https://github.com/digbug82/PikPak_Enhancement_Master) - (518★) Userscript for PikPak web: drive-wide search, advanced path bar, batch operations, mobile layout. Chinese, English and other languages.
 - [put.io Extension](https://chromewebstore.google.com/detail/gmlaklldebhgnhfoppklejnjcmndcehf) - Official. Chrome (2,000 users)/[Firefox](https://addons.mozilla.org/firefox/addon/put-io/). Right-click a link or magnet to send it to put.io.
 
 ## Telegram & Discord Bots
 
 ### Telegram
 - [unchained-bot-kotlin](https://github.com/LivingWithHippos/unchained-bot-kotlin) - (29★) RD. Unmaintained since 2022.
-- [DebridBot](https://github.com/Oihalitz/DebridBot) - (6★) RD, AD, TorBox, PM, DL, Mega-Debrid, Deepbrid, High-Way. Hoster links, magnets, torrents, FileCrypt folders.
+- [DebridBot](https://github.com/Oihalitz/DebridBot) - (7★) RD, AD, TorBox, PM, DL, Mega-Debrid, Deepbrid, High-Way. Hoster links, magnets, torrents, FileCrypt folders.
 - [alldebridBot](https://github.com/Bildcraft1/alldebridBot) - (3★) AD. Unmaintained since 2024.
-- [rdctl-bot](https://github.com/crazyuploader/rdctl-bot) - (2★) RD
-- [debrid-bot](https://github.com/shahdab212/debrid.link-bot) - (2★) DL (Cloudflare Worker proxy)
+- [rdctl-bot](https://github.com/crazyuploader/rdctl-bot) - (4★) RD
+- [debrid.link-bot](https://github.com/shahdab212/debrid.link-bot) - (2★) DL (Cloudflare Worker proxy)
 - [RD Cache Bot](https://gitlab.com/lucasliet/real-debrid-cache-telegram-bot) - RD (GitLab). Adds each Switch game file (nsp/xci) to RD as its own torrent so WebDAV shows no RAR archives. Portuguese.
 - [Deepbrid Bot](https://t.me/DeepbridTBot) - Official Deepbrid
 - [TorBox Bot](https://t.me/torboxapp_command_bot) - Official TorBox bot: add and list downloads, pay, get account notifications. Link it under TorBox's Integration settings.
-- [SeedrccBot](https://github.com/hemantapkh/SeedrccBot) - (95★) Manage one or more Seedr accounts from Telegram.
-- [mirror-leech-telegram-bot](https://github.com/anasty17/mirror-leech-telegram-bot) - (4,350★) Self-hosted bot that mirrors or leeches links, torrents and NZBs to Google Drive, Telegram or any rclone remote. Optional AllDebrid key for hoster links and magnets.
-- [WZML-X](https://github.com/SilentDemonSD/WZML-X) - (1,531★) mirror-leech bot fork; the `-ad` flag unlocks hoster links or runs magnets entirely on AllDebrid and downloads from its CDN.
+- [SeedrccBot](https://github.com/hemantapkh/SeedrccBot) - (96★) Manage one or more Seedr accounts from Telegram.
+- [mirror-leech-telegram-bot](https://github.com/anasty17/mirror-leech-telegram-bot) - (4,394★) Self-hosted bot that mirrors or leeches links, torrents and NZBs to Google Drive, Telegram or any rclone remote. Optional AllDebrid or TorBox key for hoster links and magnets.
+- [WZML-X](https://github.com/SilentDemonSD/WZML-X) - (1,546★) mirror-leech bot fork; the `-ad` flag unlocks hoster links or runs magnets entirely on AllDebrid and downloads from its CDN.
 
 ### Discord
 - [AllDebrid Bot](https://top.gg/bot/1046107001584881734) - AD (top.gg). Not affiliated with AllDebrid.
 - [Deepbrid Bot](https://www.deepbrid.com/page/discord-bot) - Official Deepbrid
-- [disbox](https://github.com/gabrieljcodes/disbox) - (3★) TorBox
+- [relais](https://github.com/gabrieljcodes/relais) - (4★) TorBox. Formerly disbox: self-hosted TorBox relay with a Discord bot, web dashboard, REST API and permanent download links.
 - [NyaaScraperRD](https://github.com/Anezium/NyaaScraperRD) - RD+Nyaa. Unmaintained since 2024.
 
 ## API Libraries
-- [TorBox SDKs](https://github.com/TorBox-App/torbox-sdk-py) - Official. [Python](https://github.com/TorBox-App/torbox-sdk-py), [JavaScript](https://github.com/TorBox-App/torbox-sdk-js), [Go](https://github.com/TorBox-App/torbox-sdk-go). TorBox.
-- [go-debrid](https://github.com/Deflix-tv/go-debrid) - (36★) Go. RD/AD/PM. Used by Deflix. Unmaintained since 2021.
-- [rd_api_py](https://github.com/s-krilla/rd_api_py) - (19★) Python. RD. Unmaintained since 2023.
+- [TorBox SDKs](https://github.com/TorBox-App/torbox-sdk-py) - Official. [Python](https://github.com/TorBox-App/torbox-sdk-py), [JavaScript](https://github.com/TorBox-App/torbox-sdk-js), [Go](https://github.com/TorBox-App/torbox-sdk-go), [PHP](https://github.com/TorBox-App/torbox-sdk-php), [Rust](https://github.com/TorBox-App/torbox-sdk-rs), [Kotlin](https://github.com/TorBox-App/torbox-sdk-kotlin), [C#](https://github.com/TorBox-App/torbox-sdk-csharp), [C++](https://github.com/TorBox-App/torbox-sdk-cpp). TorBox.
+- [go-debrid](https://github.com/Deflix-tv/go-debrid) - (34★) Go. RD/AD/PM. Used by Deflix. Unmaintained since 2021.
+- [rd_api_py](https://github.com/sphykik/rd_api_py) - (19★) Python. RD. Unmaintained since 2023.
 - [RD.NET](https://github.com/rogerfar/RD.NET) - (14★) C#. RD. Same author: [Alldebrid.NET](https://github.com/rogerfar/Alldebrid.NET) (AD), [Premiumize.NET](https://github.com/rogerfar/Premiumize.NET) (PM).
-- [open-alldebrid](https://github.com/pierre-emmanuelJ/open-alldebrid) - (13★) OpenAPI 3.1 spec of the AllDebrid API, checked against the live API, with Go, TypeScript, Python, Kotlin, PHP, Rust, C# and Swift SDKs. AD.
-- [torbox-kmp-client](https://github.com/LivingWithHippos/torbox-kmp-client) - (13★) Kotlin Multiplatform. TorBox.
-- [node-all-debrid](https://github.com/TheBeastLT/node-all-debrid) - (6★) JavaScript. AD. Same author: [node-premiumize](https://github.com/TheBeastLT/node-premiumize) (PM), [node-debrid-link](https://github.com/TheBeastLT/node-debrid-link) (DL).
+- [open-alldebrid](https://github.com/pierre-emmanuelJ/open-alldebrid) - (16★) OpenAPI 3.1 spec of the AllDebrid API, checked against the live API, with Go, TypeScript, Python, Kotlin, PHP, Rust, C# and Swift SDKs. AD.
+- [torbox-kmp-client](https://github.com/LivingWithHippos/torbox-kmp-client) - (14★) Kotlin Multiplatform, only the JVM target is confirmed working. TorBox.
+- [node-all-debrid](https://github.com/TheBeastLT/node-all-debrid) - (7★) JavaScript. AD. Same author: [node-premiumize](https://github.com/TheBeastLT/node-premiumize) (PM), [node-debrid-link](https://github.com/TheBeastLT/node-debrid-link) (DL).
 - [node-torbox-api](https://www.npmjs.com/package/node-torbox-api) - JavaScript. TorBox. Last release v0.1.4 (Nov 2024).
-- [debrid-ts](https://www.npmjs.com/package/debrid-ts) - TypeScript. RD/AD/PM.
+- [debrid-ts](https://www.npmjs.com/package/debrid-ts) - TypeScript. RD, AD, PM, TorBox, DL, Offcloud, put.io, EasyDebrid.
 - [seedrcc](https://github.com/hemantapkh/seedrcc) - (95★) Python. Seedr.
-- [put.io SDKs](https://github.com/putdotio) - Official. TypeScript (24★), Go (21★), Swift (19★). put.io.
+- [put.io SDKs](https://github.com/putdotio) - Official. [TypeScript](https://github.com/putdotio/putio-sdk-typescript) (26★), [Go](https://github.com/putdotio/go-putio) (21★), [Swift](https://github.com/putdotio/putio-sdk-swift) (19★), [Kotlin](https://github.com/putdotio/putio-sdk-kotlin) (1★). put.io.
 
 ## Deployment Stacks
-- [sailarr-installer](https://github.com/JaviPege/sailarr-installer) - (74★) One-command installer for the Sailarr's Guide stack: RD, the *arrs and Plex.
-- [TorBox-Media-Server](https://github.com/nordicnode/TorBox-Media-Server) - (55★) Zero-local-storage. One script sets up a TorBox-powered Docker media server (Linux/Windows).
-- [Naralux/mediacenter](https://github.com/Naralux/mediacenter) - (41★) RD+*Arr infinite streaming docker-compose.
-- [Surge](https://github.com/amcgready/Surge) - (33★) Docker deployment toolkit for Plex/Jellyfin/Emby stacks with Decypharr, cli_debrid and Zurg.
+- [sailarr-installer](https://github.com/JaviPege/sailarr-installer) - (73★) One-command installer for the Sailarr's Guide stack: RD, the *arrs and Plex.
+- [TorBox-Media-Server](https://github.com/nordicnode/TorBox-Media-Server) - (60★) Zero-local-storage. One script sets up a TorBox-powered Docker media server (Linux/Windows).
+- [Naralux/mediacenter](https://github.com/Naralux/mediacenter) - (42★) RD+*Arr infinite streaming docker-compose.
+- [Surge](https://github.com/amcgready/Surge) - (33★) Docker deployment toolkit for Plex, Jellyfin or Emby with Decypharr. Writes Zurg config, but Zurg itself is deployed separately. This is the CLI version; there is also a web launcher, [Surge-Web](https://github.com/amcgready/Surge-Web).
 - [debrid-umbrel-app-store](https://github.com/Deudly/debrid-umbrel-app-store) - (0★) Debrid apps (Comet) for Umbrel. Unmaintained since 2024.
 - [Maestro](https://github.com/clayboicardi/maestro) - (0★) MCP server: lets an AI agent read, audit and edit your Stremio addon configs (AIOStreams) for RD.
-- [Easy AIOStreams](https://github.com/alpinezx/easy-aiostreams) - (57★) One-command installer for your own AIOStreams instance on a VPS or a home computer: Docker, Caddy with automatic HTTPS, login, backup/restore; home installs via Cloudflare Tunnel.
-- [Viren's Docker Compose Template](https://github.com/Viren070/docker-compose-template) - (216★) From the AIOStreams author: Docker Compose files with Traefik and Authelia for 100+ apps, among them AIOStreams, Comet, MediaFusion, StremThru, Zurg, Decypharr, DebriDav, NzbDAV, AltMount, TorBox Manager and the *arrs.
+- [Easy AIOStreams](https://github.com/alpinezx/easy-aiostreams) - (69★) One-command installer for your own AIOStreams instance on a VPS or a home computer: Docker, Caddy with automatic HTTPS, login, backup/restore; home installs via Cloudflare Tunnel.
+- [Viren's Docker Compose Template](https://github.com/Viren070/docker-compose-template) - (219★) From the AIOStreams author: Docker Compose files with Traefik and Authelia for 100+ apps, among them AIOStreams, Comet, MediaFusion, StremThru, Zurg, Decypharr, DebriDav, NzbDAV, AltMount, TorBox Manager and the *arrs.
 
 ## Comparison & Reference
-- [Debrid Services Comparison](https://github.com/fynks/debrid-services-comparison) - (632★) Interactive web app comparing pricing, features, and 300+ supported hosts across all debrid services. [debridcompare.pages.dev](https://debridcompare.pages.dev)
+- [Debrid Services Comparison](https://github.com/fynks/debrid-services-comparison) - (653★) Interactive web app comparing pricing, features, and 250+ supported hosts across 12 debrid services. [debridcompare.pages.dev](https://debridcompare.pages.dev)
 - [FMHY: Debrid / Leeches](https://fmhy.net/downloading#debrid-leeches) - Free Media Heck Yeah's maintained section of debrid services, managers and leech tools.
 - [StreamStack](https://streamstack.media) - 20+ tools documented, a debrid provider comparison table, and setup guides for Plex, Jellyfin, Kodi, Infuse, Stremio, Riven, TorBox and ElfHosted.
 - [Savvy Guides](https://savvyguides.wiki) - Sailarr's Guide, Zurg and Riven guides.
-- [stremio-addons.net](https://stremio-addons.net) - Community Stremio addon directory; successor to the [stremio-addons-list](https://github.com/stremio-community/stremio-addons-list) repo (1,149★, archived Nov 2025).
+- [stremio-addons.net](https://stremio-addons.net) - Community Stremio addon directory; successor to the [stremio-addons-list](https://github.com/stremio-community/stremio-addons-list) repo (1,155★, archived Nov 2025).
 - [LeechListing](https://leechlisting.com) - Free PLG directory.
-- [alternativeer.com](https://alternativeer.com/mydebrid) - 74 debrid and premium link generator alternatives with user ratings.
+- [alternativeer.com](https://alternativeer.com/mydebrid) - 74 rated MyDebrid alternatives, including some dead services.
 - [multihoster.org](https://multihoster.org) - English reviews of file hosts and multihosters. Dated: still covers Zippyshare, Openload and Zevera.
-- ~~[mymultihoster.org](https://mymultihoster.org)~~ - English multihoster reviews. ⚠️ Dead (Nov 2026). Cloudflare 522, origin down; last archived Apr 2026.
-- [TorBox Post-Mortems](https://github.com/TorBox-App/torbox-post-mortems) - (16★) Official write-ups of TorBox's large outages (Apr and Jun 2026).
+- ~~[mymultihoster.org](https://mymultihoster.org)~~ - English multihoster reviews. ⚠️ Dead (Nov 2026). Cloudflare 522, origin down; last archived Jul 2026.
+- [TorBox Post-Mortems](https://github.com/TorBox-App/torbox-post-mortems) - (16★) Official write-ups of TorBox's large outages (Apr, Jun and Aug 2026).
 
 <details>
   <summary>German-language comparisons</summary>
 
   - [multihosts.de](https://multihosts.de) - Multihoster tests since 2019, updated 2026.
-  - [beyondo.one](https://www.beyondo.one/hosting/multihoster/) - 24 multihosters with filters for price, torrent and Usenet support.
+  - [beyondo.one](https://www.beyondo.one/hosting/multihoster/) - 23 multihosters with filters for price, torrent and Usenet support.
   - [myfilehoster.de](https://www.myfilehoster.de/multihoster/) - 14 multihosters with host lists, Usenet/torrent support and prices.
-  - [multio.ch](https://multio.ch) - Swiss multihoster ranking (2026); ranks High-Way first by its own stated choice.
+  - [multio.ch](https://multio.ch) - Swiss multihoster ranking (2026); ranks High-Way first by its own stated choice. Site is up, but broken DNSSEC keeps it from loading on Google, Cloudflare and Quad9 DNS (Dec 2026).
   - [usefulvid.com](https://usefulvid.com/multihoster-sharehoster-im-vergleich-tabelle/) - Multihoster comparison table (last updated 2024).
   - [filehosterz.net](https://www.filehosterz.net/multihoster) - Multihoster comparison (last updated 2022).
 </details>
@@ -714,16 +714,17 @@ Run your own cloud torrent service on a VPS or at home. Most are open source; ch
 ## Guides and Tutorials
 - [A Sailarr's Guide to Plex + Real-Debrid](https://savvyguides.wiki/sailarrsguide/)
 - [Streaming from Real-Debrid with Plex (*on ElfHosted*)](https://docs.elfhosted.com/guides/media/stream-from-real-debrid-with-plex/)
+- [FireFlix](https://github.com/luckygreen/FireFlix) - (5★) Setup guide for a Netflix-like Fire TV Stick with Kodi, Umbrella and RD
 - [CoreLab Tech](https://corelab.tech) - Plex/Jellyfin + Real-Debrid with DUMB, Decypharr and Stremio setup guides (2026)
-- [Stremio Perfect Setup](https://luckynumb3rs.github.io/stremio-perfect-setup/) - (334★) Beginner's guide to a Stremio/Nuvio setup with debrid and AIOStreams
-- [Viren070 Guides](https://guides.viren070.me) - Stremio/debrid setup (Stremio guide last updated Aug 2024)
+- [Streaming Perfect Setup](https://numb3rs.stream/) - (387★) Beginner's guide to a Stremio/Nuvio setup with debrid and AIOStreams
+- [Viren070 Guides](https://guides.viren070.me) - Stremio/debrid setup (Stremio guide last updated Aug 2026)
 - [TorBox Help Center](https://support.torbox.app/en/) - Official answers on TorBox limits, features and troubleshooting
 - [TROYPOINT](https://troypoint.com/real-debrid/) - Real-Debrid setup guide, comparisons, alternatives
 - [Stremio + TorBox Guide](https://stremio-torbox-guide.pages.dev/) - Step-by-step Stremio setup with TorBox, using the Stremio Account Bootstrapper
 
 ## Miscellaneous
-- [Awesome *Arr](https://github.com/Ravencentric/awesome-arr) - (4,464★)
-- [MultiUp](https://multiup.io) - Upload to multiple file hosts simultaneously, plus link debriding. Heavily used in German scene.
+- [Awesome *Arr](https://github.com/Ravencentric/awesome-arr) - (4,583★)
+- [MultiUp](https://multiup.io) - Upload to multiple file hosts simultaneously, plus link debriding.
 - ~~[Go4Up](https://go4up.com)~~ - Multi-host upload service. ⚠️ Dead (Nov 2026). Domain parked (ParkLogic redirect page).
 
 ## Contribution Guidelines
