@@ -229,17 +229,17 @@ No file-host unlocking or Usenet. Both also fetch direct URLs.
 
 ### Chinese Cloud Torrent Services
 
-Chinese cloud drives with "offline download" (离线下载 / 云下载 / 云添加), which fetches torrents and links to the drive server-side. Some need a mainland phone number.
+Chinese cloud drives with "offline download" (离线下载 / 云下载 / 云添加), which fetches torrents and links to the drive server-side. Some need a mainland phone number. Xunlei, Quark and 123 Cloud figures follow [SSPAI's December 2026 comparison](https://sspai.com/post/121117).
 
 <details>
   <summary>Chinese services</summary>
 
-  - [115](https://115.com) - free 15GB, no cloud download / `¥300/yr` (~$45) VIP, no extra storage / `¥500/yr` (~$75) VIP + 15TB (5TB outside promotions) — "King of offline downloads." Annual VIP is sold with 1,500 cloud downloads/mo, up to 500GB each, but new buyers report getting 500 (Dec 2026). Needs Chinese phone.
-  - [Xunlei Cloud](https://pan.xunlei.com) - free 10GB, a few cloud adds / cloud-only member `¥198/yr` (~$30), 10TB, 500 cloud adds/day, 2TB/mo retrieval / annual Super Member `¥264/yr` (~$39), 12TB, 1,000 cloud adds/day, 10TB/mo.
-  - [Guangya Cloud (光鸭云盘)](https://www.guangyapan.com) - free 2TB / `¥258/yr` auto-renewing (~$39), first year `¥108` (~$16) for new or `¥188` (~$28) for existing customers — Xunlei's new drive (2026). Batch cloud-add of magnet, ed2k and HTTP links (3/day free, 1,000/day paid), up to 500TB on paid plans. SMS login with a mainland number only.
+  - [115](https://115.com) - free 15GB, no cloud download / `¥300/yr` (~$45) VIP, no extra storage / `¥500/yr` (~$75) VIP + 15TB (5TB outside promotions) — Annual VIP is sold with 1,500 cloud downloads/mo, up to 500GB each, but new buyers report getting 500 (Dec 2026).
+  - [Xunlei Cloud](https://pan.xunlei.com) - free 10GB / cloud-only member `¥198/yr` (~$30), 10TB, 500 cloud adds/day, 2TB/mo retrieval / annual Super Member `¥264/yr` (~$39), 12TB, 1,000 cloud adds/day, 10TB/mo.
+  - [Guangya Cloud (光鸭云盘)](https://www.guangyapan.com) - free 2TB / `¥258/yr` auto-renewing (~$39), first year `¥108` (~$16) for new or `¥188` (~$28) for existing customers — Xunlei's new drive (2026). Batch cloud-add of magnet, ed2k and HTTP links (1,000/day paid), up to 500TB on paid plans. SMS login with a mainland number only.
   - [Quark](https://pan.quark.cn) - free 10GB (throttled) / SVIP `¥198/yr` (~$30), 8TB / SVIP+ `¥258/yr` (~$39), 10TB — Alibaba-owned. Magnet, ed2k and .torrent offline download.
-  - [Baidu Pan](https://pan.baidu.com) - free space reportedly 10-200GB for new accounts, no longer 2TB / SVIP `¥298/yr` (~$45) list (5TB, 1,000 cloud adds/day) — largest user base. Cloud add (离线下载) of links and torrents; free users earn adds by watching ads. Severely throttled on free.
-  - [BitQiu](https://pan.bitqiu.com) - free 20GB, no cloud download / SVIP `¥298/yr` (~$45), 6TB — "Southern 115." Cloud download is members-only (not on iOS).
+  - [Baidu Pan](https://pan.baidu.com) - free tier / SVIP `¥298/yr` (~$45) list (5TB, 1,000 cloud adds/day) — Cloud add (离线下载) of links and torrents; free users earn adds by watching ads. Severely throttled on free.
+  - [BitQiu](https://pan.bitqiu.com) - free 20GB, no cloud download / SVIP `¥298/yr` (~$45), 6TB — Cloud download is members-only (not on iOS).
   - [123 Cloud](https://123pan.com) - free tier cut in Dec 2026: 20GB/mo of uploads the service does not already store, and free downloads only from 02:00 to 09:00 China time for files you uploaded yourself / `¥164.9/yr` (~$25, 10TB) to `¥329.9/yr` (~$49, 50TB) — no speed cap for anyone. HTTP and magnet offline download with a 1-3TB/mo quota. WebDAV on the 50TB plan.
   - [Weiyun](https://weiyun.com) - free 5GB, no offline download / SVIP `¥30/mo` (~$4.50) `¥208/yr` (~$31), 6TB — Tencent. 40-75 offline downloads/day (links or .torrent) for SVIP; not on iOS.
   - [TeraBox](https://terabox.com) - up to 1TB free — Baidu international. Remote upload (magnet/torrent) removed in 2023, with no plans to restore it soon.
