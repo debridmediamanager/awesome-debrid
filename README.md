@@ -61,7 +61,7 @@ and offer video playback. The list below records what each service supports.
 - [Offcloud](https://offcloud.com/) - `€10/mo` `€40/yr` — torrents, direct links and video sites, cloud upload to FTP/cloud storage. Sold in Jan 2026 and rebuilt by a new team; lifetime plans were ended. Shares Premiumize's torrent cache. Links work from several IPs at once.
 - [Opdeb](https://www.opdeb.com/) - `€5/mo` `€20/6mo` `€35/yr` — OCH (50+ hosts), torrents, web player. Per-host daily link limits (e.g. ddownload 10/day). VPN/proxy allowed. Since 2017.
 - [ProLeech](https://proleech.link/) - `~€7.60/30d` `€20/90d` `€61/yr` — OCH (50+ hosts), torrents. Per-host daily limits (e.g., Rapidgator 100GB, K2S 5GB). No file storage (proxy-only); links work only for your IP. Android app, browser extensions. 3.1/5 on Trustpilot (19 reviews).
-- [Real-Debrid](http://real-debrid.com/?id=20474106) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` — torrents, OCH. `100` active torrents, `2TB` max torrent, 72h to finish a download. No fixed overall bandwidth cap, but some hosts have traffic limits and excessive use can bring temporary restrictions. Sharing an account or its links can get it suspended; VPS/datacenter use needs paid Remote Traffic (`€3/100GB`). Refuses some releases by name since May 2026 (`451 infringing_file`).
+- [Real-Debrid](http://real-debrid.com/?id=20474106) - `€3/15d` `€4/30d` `€9/90d` `€16/180d` (as of Aug 2026; the pricing page now needs a login) — torrents, OCH. `100` active torrents, `2TB` max torrent, 72h to finish a download. No fixed overall bandwidth cap, but some hosts have traffic limits and excessive use can bring temporary restrictions. Sharing an account or its links can get it suspended; VPS/datacenter use needs paid Remote Traffic (`€3/100GB`). Refuses some releases by name since May 2026 (`451 infringing_file`).
 - [RPNet](https://premium.rpnet.biz) - `$7.50/mo` — OCH (55+ hosts), magnet links, VPN included. Storage and traffic limits are not published. Reportedly taken over by Premiumize in 2022, never confirmed.
 - ~~[BOBY](https://boby.sh)~~ - ⚠️ Dead (Nov 2026). boby.sh has no address record on Cloudflare or Google DNS. The Wayback Machine last captured the site in May 2026.
 - ~~[EasyDebrid](https://easydebrid.com/)~~ - `$4.50/mo` (sold via Paradise-Cloud) — ⚠️ Abandoned (Nov 2026). The site still takes payments, but users report the operator gone, payments taken and the service failing for many, though it still worked for some in Jun 2026 (r/EasyDebrid, Mar-Dec 2026). Its successor Debrider is listed under Torrent + Usenet. Avoid.
@@ -180,7 +180,7 @@ No file-host unlocking or Usenet. Both also fetch direct URLs.
   - [Rapidb.it](https://rapidb.it) - 10 hosts.
   - [DropX](https://dropx.to) - 7 hosts.
   - [Turbix.pl](https://turbix.pl) - ⚠️ 403 from its web host everywhere tried (Dec 2026), so unconfirmed.
-  - [Rapids24.pl](https://rapids24.pl)
+  - [Rapids24.pl](https://rapids24.pl) - ⚠️ 403 from its web host (Dec 2026), so unconfirmed.
   - ~~[RapidGrab.pl](https://rapidgrab.pl)~~ - now redirects to Rapideo.net.
   - ~~Fastfiles.pl~~ - now redirects to Zapisz.se.
   - Easyfiles.pl - ⚠️ 403 from its web host everywhere tried (Dec 2026), so unconfirmed.
@@ -263,7 +263,7 @@ PikPak is widely reported to be a Xunlei spin-off for overseas markets (no publi
   - [TurkDown](https://turkdown.com) - free, torrent section. Answered 403 on every network tried (Dec 2026).
   - ~~[VNZLeech](https://vnzleech.com)~~ - Vietnamese. ⚠️ Dead (Dec 2026). Domain now redirects to MultiDebrid.
   - [KingOfDown](https://kingofdown.com) - free, ad-supported. Site dated 2014, host list mostly defunct.
-  - [MultiLeech](https://multileech.net) - CBox. Answering 503 in Dec 2026.
+  - [MultiLeech](https://multileech.net) - CBox, free plus VIP. Loads from some networks only (503 from others, Dec 2026).
   - ~~[PremiumLinkGenerator.com](https://premiumlinkgenerator.com)~~ - ⚠️ Scam. Trustpilot reviewers (Sep and Nov 2026) got only corrupted files. The bare domain bounces through a vk.com redirect to ww.premiumlinkgenerator.com.
   - ~~[AnyDebrid](https://anydebrid.com/)~~ - see the scam warning above.
   - ~~[DebridLeech](https://debridleech.com)~~ - see the scam warning above.
