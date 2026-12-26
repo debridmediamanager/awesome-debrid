@@ -479,109 +479,108 @@ Run your own cloud torrent service on a VPS or at home. Most are open source; ch
 - [zurg](https://zurg.debridmediamanager.com/) - Every debrid account and Usenet in one folder that Plex, Jellyfin, Emby and Infuse read like a normal drive. Mount it with rclone. The [public release](https://github.com/debridmediamanager/zurg-public) is Real-Debrid only. Nightlies with every supported debrid service and Usenet are for sponsors.
 
 ## Content Managers
-- [Debrid Media Manager](https://debridmediamanager.com/) - Find movies and shows and keep them in your debrid library. RD/AD/TB/PM/OC/DL. Share libraries as [hashlists](https://hashlists.debridmediamanager.com/). Free to use. Sponsors also get [Torznab](https://debridmediamanager.com/torznab) and [Newznab](https://debridmediamanager.com/newznab) feeds for Sonarr, Radarr and Prowlarr.
-- [Unchained](https://github.com/LivingWithHippos/unchained-android) - (649★) Android app for RD: torrents and magnets, hoster links, streaming to mpv/VLC, search plugins. On F-Droid and Google Play.
-- [TorBox Manager](https://github.com/jittarao/torbox-app) - (187★) Web UI alternative for TorBox. Batch-add torrents, magnets, hoster links and NZBs; pick files across torrents.
-- [atba](https://github.com/93Pd9s8Jt/atba) - (183★) Android client for TorBox with streaming. Android TV support is partial.
-- [utac](https://github.com/ech0devv/utac) - (81★) Android client for TorBox.
-- [nullseek](https://github.com/LivingWithHippos/nullseek) - (41★) Android app for TorBox, by the Unchained developer.
-- [T-Box](https://github.com/maniac75/t-box-for-torbox) - (22★) Native iPhone client for TorBox (sideload; AltStore/Feather source available): torrents, web downloads and the queue, add from the Share sheet, background downloads to Files or Photos, open in Infuse, VLC or VidHub.
+- [Debrid Media Manager](https://debridmediamanager.com/) - Find movies and shows and keep them in your debrid library. RD/AD/TB/PM/OC/DL, plus put.io for transfers and downloads only. Share libraries as [hashlists](https://hashlists.debridmediamanager.com/). Free to use. Sponsors also get [Torznab](https://debridmediamanager.com/torznab) and [Newznab](https://debridmediamanager.com/newznab) feeds for Sonarr, Radarr and Prowlarr.
+- [Unchained](https://github.com/LivingWithHippos/unchained-android) - (657★) Android app for RD: torrents and magnets, hoster links, streaming to mpv/VLC, search plugins. On F-Droid and Google Play.
+- [TorBox Manager](https://github.com/jittarao/torbox-app) - (202★) Web UI alternative for TorBox. Batch-add torrents, magnets, hoster links and NZBs; pick files across torrents.
+- [atba](https://github.com/93Pd9s8Jt/atba) - (196★) Android client for TorBox with streaming. Android TV support is partial.
+- [utac](https://github.com/ech0devv/utac) - (80★) Android client for TorBox.
+- [nullseek](https://github.com/LivingWithHippos/nullseek) - (53★) Android app for TorBox, by the Unchained developer.
+- [T-Box](https://github.com/maniac75/t-box-for-torbox) - (51★) Native iPhone client for TorBox (sideload; AltStore/Feather source available): torrents, web downloads and the queue, add from the Share sheet, background downloads to Files or Photos, open in Infuse, VLC or VidHub.
 - [Real Debrid Manager](https://github.com/AyushSehrawat/rdm) - (88★) Web UI to search and manage RD downloads and torrents. Archived.
-- [DebridUI](https://github.com/viperadnan-git/debridui) - (106★) Web debrid client: manage files across several accounts, discover trending titles, stream to your player, addon support. RD, TorBox, AD. Hosted at [debridui.viperadnan.com](https://debridui.viperadnan.com).
-- [Piko](https://github.com/NihilDigit/piko) - (657★) Fast PikPak client for Android and Windows (macOS, Linux experimental). Parses magnets, torrents and share links with per-file selection, multi-connection transfers, drive-wide search.
-- [DebForge](https://github.com/AbhinavXT/debforge) - (11★) Android/Android TV app for TorBox, RD, AD, PM and DL: library with posters, built-in player, 16-connection downloads, auto-download new episodes. On [F-Droid](https://f-droid.org/packages/com.abhinavxt.debforge).
-- [TorBox Desktop](https://github.com/jkalasas/torbox-app) - (27★) Native TorBox client for Windows, Linux and Android: torrents and web downloads, file picker, local transfers with bandwidth cap.
+- [DebridUI](https://github.com/viperadnan-git/debridui) - (108★) Web debrid client: manage files across several accounts, discover trending titles, stream to your player, addon support. RD, TorBox, AD, PM, DL. Hosted at [debridui.viperadnan.com](https://debridui.viperadnan.com).
+- [Piko](https://github.com/NihilDigit/piko) - (1,997★) Fast PikPak client for Android and Windows (macOS, Linux and iOS experimental). Parses magnets, torrents and share links with per-file selection, multi-connection transfers, drive-wide search.
+- [DebForge](https://github.com/AbhinavXT/debforge) - (35★) Android/Android TV app for TorBox, RD, AD, PM, DL and Offcloud: library with posters, built-in player, downloads with up to 16 connections, auto-download of new episodes. With RD it takes hoster links only, no magnets. On [F-Droid](https://f-droid.org/packages/com.abhinavxt.debforge).
+- [TorBox Desktop](https://github.com/jkalasas/torbox-app) - (28★) Native TorBox client for Windows, Linux and Android: torrents and web downloads, file picker, local transfers with bandwidth cap.
 - [Premiumize.me app](https://play.google.com/store/apps/details?id=me.premiumize.app) - Official Android app (10K+ installs, 4.6★): browse your cloud, add torrents and hoster links, magnet handler. Paid account needed.
-- [TorBox Companion](https://github.com/crazycacti/torbox-companion) - (24★) Rust rewrite of TorBox Manager: torrents, web downloads and Usenet, search with add-to-library, a player, uploads to Google Drive, Dropbox or OneDrive, automation rules. Docker.
+- [TorBox Companion](https://github.com/crazycacti/torbox-companion) - (27★) Rust rewrite of TorBox Manager: torrents, web downloads and Usenet, search with add-to-library, a player, uploads to Google Drive, Dropbox or OneDrive, automation rules. Docker.
 - [AllDebrid Mobile App](https://alldebrid.com/m/) - Official mobile web app: add links and magnets, get notified when a torrent is ready, stream to your local player.
 
 ## Streaming Apps
-- [Seanime](https://github.com/5rahim/seanime) - (4,303★) Anime/manga media server. Desktop+Web. Streams torrents through RD, TorBox, AllDebrid, Premiumize. Mobile and TV client: [Tenji](https://github.com/5rahim/seanime-tenji) (92★, iOS, Android, tvOS, Android TV).
-- [Debrify](https://github.com/varunsalian/debrify) - (638★) Open-source media hub with a built-in player: debrid accounts, WebDAV, IPTV and Stremio addon catalogs in one app. Supports RD, TorBox, Premiumize, PikPak, AllDebrid. Android, Android TV, iOS, Apple TV, Windows, macOS, Linux. Flutter.
-- [WuPlay](https://github.com/wuplayapp/wuplay-releases) - (566★) Android TV. Plays Stremio addons with profiles, watchlists and multi-device sync. No account needed.
-- [Lumera](https://github.com/LumeraD3v/Lumera) - (238★) Android TV. Consumes Stremio addons without Stremio; imports your Stremio account.
-- [DodoStream](https://github.com/DodoraApp/DodoStream) - (247★) Open-source Android TV/Android media hub for Stremio addons. Profiles, no accounts.
-- [Ferrite](https://github.com/Ferrite-iOS/Ferrite) - (190★) iOS. Media search engine with plugins. Supports RD, AllDebrid, Premiumize, TorBox, Offcloud.
-- [Orivio TV](https://github.com/prehakanson-art/OrivioTVAppleTV) - (126★) tvOS. Addon + debrid streaming with Trakt/TMDB. Sideloaded.
-- [Flixorent](https://github.com/Hashaleen420/Flixorent) - (101★) Android/Android TV. Netflix-style app for RD, TorBox, AllDebrid with a built-in downloader.
-- [Nuvio](https://nuvio.tv) - Free, open-source app that plays your Stremio-compatible addons with profiles, watch progress and Trakt. Android ([4,390★](https://github.com/NuvioMedia/NuvioMobile)), Android TV ([3,349★](https://github.com/NuvioMedia/NuvioTV)), webOS/Tizen, iOS via AltStore; desktop in alpha.
-- [Syncler](https://syncler.net/) - Android, Android TV and Fire TV. Debrid suite, link filtering and auto-select, multiple profiles with locks, Trakt/Simkl sync. Paid Syncler+ tier.
+- [Seanime](https://github.com/5rahim/seanime) - (4,436★) Anime/manga media server. Desktop+Web. Streams torrents through RD, TorBox, AllDebrid, Premiumize. Mobile and TV client: [Tenji](https://github.com/5rahim/seanime-tenji) (103★, iOS, Android, tvOS, Android TV).
+- [Debrify](https://github.com/varunsalian/debrify) - (693★) Open-source media hub with a built-in player: debrid accounts, WebDAV, IPTV and Stremio addon catalogs in one app. Supports RD, TorBox, Premiumize, PikPak, AllDebrid. Android, Android TV, iOS, Apple TV, Windows, macOS, Linux. Flutter.
+- [WuPlay](https://github.com/wuplayapp/wuplay-releases) - (619★) Android TV, with a phone and tablet app in beta. Plays Stremio addons with profiles, watchlists and multi-device sync. No account needed.
+- [Lumera](https://github.com/LumeraD3v/Lumera) - (242★) Android TV. Consumes Stremio addons without Stremio; imports your Stremio account.
+- [DodoStream](https://github.com/DodoraApp/DodoStream) - (249★) Open-source Android TV/Android media hub for Stremio addons. Profiles, no accounts.
+- [Ferrite](https://github.com/Ferrite-iOS/Ferrite) - (191★) iOS. Media search engine with plugins. Supports RD, AllDebrid, Premiumize, TorBox, Offcloud.
+- [Orivio TV](https://github.com/prehakanson-art/OrivioTVAppleTV) - (145★) tvOS. Addon + debrid streaming with Trakt/TMDB. Sideloaded.
+- [Flixorent](https://github.com/Hashaleen420/Flixorent) - (104★) Android/Android TV. Netflix-style app for RD, TorBox, AllDebrid and Premiumize (beta), with a built-in downloader.
+- [Nuvio](https://nuvio.tv) - Free, open-source app that plays your Stremio-compatible addons with profiles, watch progress and Trakt. Android ([5,247★](https://github.com/NuvioMedia/NuvioMobile)), Android TV ([3,996★](https://github.com/NuvioMedia/NuvioTV)), webOS/Tizen, iOS via AltStore; desktop in beta.
+- [Syncler](https://syncler.net/) - Android, Android TV and Fire TV. Trakt/Simkl sync. The paid Syncler+ tier adds the debrid suite, link filtering and auto-select, and multiple profiles with locks.
 - [wako](https://www.wako.app/) - iPhone, iPad, Mac, Android, Android TV. Tracks what you watch and plays your sources in one tap. Free download, 7-day trial.
-- [PlayTorrio](https://playtorrio.pages.dev/) - Windows, Android/Fire TV, macOS, Linux, iOS. Stremio addons, IPTV, manga, music. Supports RD, AllDebrid, Premiumize, TorBox.
-- [DebridStream](https://debridstream.com/) - Android TV, Fire TV, mobile. Netflix-like. Built-in debrid manager, addon support, profiles. Free tier + Pro subscription. r/Debrid_Stream_App.
-- [MIRA Player](https://miraplayer.tv) - Android, Android TV, Apple TV, Mac and web. Plays IPTV, Stremio addons and your RD, TorBox, AllDebrid, Premiumize or Debrid-Link library. Closed source. Paid: $20/year or $99 lifetime.
-- [Odin](https://github.com/ad-on-is/odin-server) - (171★) Self-hosted FOSS. Jackett+RD. Server + [Android TV app](https://github.com/ad-on-is/odin-tv). Both repos archived.
-- [Debrid Vault](https://debridvault.elfhosted.com/) - Web. Manages music, movies/shows, games, audiobooks, books and comics with TorBox or RD. Playlists, Last.fm, live lyrics.
-- [Eclipse](https://eclipsemusic.app/) - Music player for iOS, macOS, Android, Android TV, Windows and web. Streams from TorBox through its Nebula addon.
-- [InkShelf](https://books.tbm.tools/) - Web. Stremio-style app for books and audiobooks. Early access.
+- [VyseTV](https://vysetv.cc/) - Formerly PlayTorrio. Windows, Android, Android TV/Fire TV, macOS, Linux, iOS, Apple TV, webOS, Tizen. Stremio addons, IPTV, Usenet, manga, music. Supports RD, AllDebrid, Premiumize, Debrid-Link, TorBox. [Source](https://gitlab.com/ayman707-ux/vysetv).
+- [DebridStream](https://debridstream.com/) - Android TV, Fire TV, mobile. Netflix-like. Built-in debrid manager, addon support, profiles. Free tier; connecting a debrid account or third-party addons needs the Pro subscription. r/Debrid_Stream_App.
+- [MIRA Player](https://miraplayer.tv) - Android, Android TV, Apple TV, Mac (Apple silicon) and web, with Windows and Fire TV in beta. Plays IPTV, Stremio addons and your RD, TorBox, AllDebrid, Premiumize or Debrid-Link library. Closed source. Paid: $20/year or $99 lifetime.
+- [Odin](https://github.com/ad-on-is/odin-server) - (169★) Self-hosted FOSS. Jackett + RD or AllDebrid. Server + [Android TV app](https://github.com/ad-on-is/odin-tv). Both repos archived.
+- [Debrid Vault](https://debridvault.elfhosted.com/) - Web. Manages music, movies/shows, games, audiobooks, books and comics with TorBox, RD or Premiumize. Playlists, Last.fm, live lyrics.
+- [Eclipse](https://eclipsemusic.app/) - Music player for iOS, macOS, Android, Android TV, Windows and web. Streams from TorBox through its Nebula addon, which is closed to new setups (Dec 2026).
+- [InkShelf](https://books.tbm.tools/) - Web. Stremio-style app for books and audiobooks. Supports RD, AllDebrid, TorBox.
 - [Pageturner](https://apps.apple.com/us/app/pageturner/id6758014135) - iPhone. Audiobook player with your own sources, including debrid. Free, Pro $7.99.
-- [Strmr](https://github.com/strmrdev/strmr-releases) - (128★) Android TV. Trakt sync, continue watching. Supports RD, AllDebrid, Premiumize. r/strmr.
-- [Kinema](https://github.com/ThilinaTLM/kinema) - (9★) Pre-1.0 desktop app (Windows/macOS/Linux). Torrentio sources via RD/AllDebrid → embedded mpv or VLC.
-- [webdav-browser](https://github.com/0xSilentNeo/WEBDAV-browser-MPV) - (22★) mpv script: browse, search and play your RD WebDAV library inside mpv, as posters or a two-panel list. Works with any WebDAV server.
-- [ARVIO](https://github.com/ProdigyV21/ARVIO) - (801★) Media hub for Android TV, Fire TV and phones (Google Play or APK), plus a self-hostable web app. Plays Stremio-compatible addons through RD, AD, PM or TorBox, and video from your Telegram channels.
-- [SceneBox](https://github.com/donbytyqi/scenebox) - (133★) Torrent streaming app for iPhone, iPad, Apple TV and Mac, fed by Stremio addons. Releases cached on RD, AD, PM, DL or TorBox play straight over HTTPS.
-- [Harbor](https://github.com/Harborofficial/Harbor) - (189★) Desktop Stremio-addon client for Windows and macOS (community Linux packages): stream ranking, watch parties, live TV, availability checks and playback through RD, AD, PM, DL or TorBox. Beta.
-- [AudioYam](https://github.com/drdilips1/Audiohub) - (14★) Audiobook, ebook and podcast app for Android and the [web](https://listen.audiohubapp.com/). Plays from Audiobookshelf and streams books from your TorBox or RD cloud.
-- [Compass](https://compass.sarl/) - Desktop Stremio-addon client for Windows and macOS (plus a browser version and community Linux packages): stream ranking, watch parties, live TV and DVR, Jellyfin/Plex libraries. Checks RD, AD, PM, DL and TorBox caches itself and cross-checks your debrid library. [Source](https://github.com/compassstremio/Compass) (50★).
-- [Rattin](https://github.com/narzaut/rattin-public) - (164★) Desktop torrent streaming app for Windows and Linux built on libmpv: TMDB browsing, binge mode with intro skipping, phone remote. Optional RD or TorBox cache for instant playback with no peers.
-- [RogPlay](https://github.com/kunwarxshashank/rogplay) - (107★) Android and Android TV player for Stremio and Nuvio addons, IPTV and local files; resolves magnets itself through RD, AD, PM or TorBox. Watch parties. Uses Google sign-in and Firebase analytics.
-- [Magnolia](https://github.com/magnolia-org/magnolia) - (21★) Torrent streaming app for Windows, macOS and Linux with built-in search and mpv playback; TorBox built in, other debrid services through extensions.
-- [Enve](https://envemedia.com/books/) - Audiobook, ebook, comic and podcast app for iOS and Android. Reads Audiobookshelf, Plex, Jellyfin, Komga and others, plus books stored on Premiumize, RD or TorBox. No ads or analytics. [Source](https://github.com/opisaac9001/Enve-Book-Player) (43★).
+- [Strmr](https://github.com/strmrdev/strmr-releases) - (131★) Android TV. Trakt sync, continue watching. Supports RD, AllDebrid, Premiumize. r/strmr.
+- [Kinema](https://github.com/ThilinaTLM/kinema) - (10★) Pre-1.0 desktop app with Linux builds only (Windows and macOS untested). Torrentio and Peerflix sources via RD/AllDebrid → embedded mpv or VLC.
+- [webdav-browser](https://github.com/0xSilentNeo/WEBDAV-browser-MPV) - (24★) mpv script: browse, search and play your RD WebDAV library inside mpv, as posters or a two-panel list. Works with any WebDAV server.
+- [ARVIO](https://github.com/ProdigyV21/ARVIO) - (949★) Media hub for Android TV, Fire TV and phones (Google Play or APK), plus a self-hostable web app. Plays Stremio-compatible addons through RD, AD, PM or TorBox, and video from your Telegram channels.
+- [SceneBox](https://github.com/donbytyqi/scenebox) - (139★) Torrent streaming app for iPhone, iPad, Apple TV and Mac, fed by Stremio addons. Releases cached on RD, AD, PM, DL or TorBox play straight over HTTPS.
+- [Harbor](https://github.com/HarborCommunity/Harbor) - (205★) Community continuation of the original Harbor, which shut down in Oct 2026. Desktop Stremio-addon client for Windows and macOS (community Linux packages): stream ranking, watch parties, live TV, availability checks and playback through RD, AD, PM, DL or TorBox. Beta.
+- [AudioYam](https://github.com/drdilips1/Audiohub) - (45★) Audiobook, ebook and podcast app for Android and the [web](https://listen.audiohubapp.com/). Plays from Audiobookshelf and streams books from your TorBox or RD cloud.
+- ~~Compass~~ - Desktop Stremio-addon client for Windows and macOS (plus a browser version and community Linux packages): stream ranking, watch parties, live TV and DVR, Jellyfin/Plex libraries. Checks RD, AD, PM, DL and TorBox caches itself and cross-checks your debrid library. ⚠️ Dead (Dec 2026). The GitHub repo is gone and compass.sarl now serves a temporary-mail page. It was a rename of the original Harbor.
+- [Rattin](https://github.com/narzaut/rattin-public) - (170★) Desktop torrent streaming app for Windows and Linux built on libmpv: TMDB browsing, binge mode with intro skipping, phone remote. Optional RD or TorBox cache for instant playback with no peers.
+- [RogPlay](https://github.com/kunwarxshashank/rogplay) - (109★) Android and Android TV player for Stremio and Nuvio addons, IPTV and local files; resolves magnets itself through RD, AD, PM or TorBox. Watch parties. Uses Google sign-in and Firebase analytics.
+- [Magnolia](https://github.com/magnolia-org/magnolia) - (30★) Torrent streaming app for Windows, macOS and Linux with built-in search and mpv playback; TorBox built in, other debrid services through extensions.
+- [Enve](https://envemedia.com/books/) - Audiobook, ebook, comic and podcast app for iOS and Android. Reads Audiobookshelf, Plex, Jellyfin, Komga and others, plus books stored on Premiumize, RD or TorBox. No ads or analytics. [Source](https://github.com/opisaac9001/Enve-Book-Player) (58★).
 
 <details>
   <summary>More streaming apps</summary>
 
   - [Debrid'em All](https://play.google.com/store/apps/details?id=com.yablio.debridemall) - Android TV. Stream torrents via AllDebrid. By Yablio.
   - [Unreal Debrid](https://play.google.com/store/apps/details?id=com.yablio.realdebridtv) - Android/ATV. RD streaming. Episode tracking, intro skip. By Yablio.
-  - [Stremize](https://stremize.com/) - Android phone, tablet, Android TV, Fire TV. Addons, debrid and Xtream/M3U playlists. Subscription.
+  - [Stremize](https://stremize.com/) - Android phone, tablet, Android TV, Fire TV. Addons, debrid and Xtream/M3U playlists. Premium from $1.75/month, $15/year or $35 lifetime (20% off yearly and lifetime until 4 Jan 2027).
   - [Weyd](https://weyd.app/) - Android TV/Fire TV. Trakt-based streaming with Premiumize, TorBox or Offcloud. From $5 per 3 months, 7-day trial.
-  - [StreamVault](https://github.com/vitobotta/streamvault) - (36★) Self-hosted web app. RD with Torrentio/Comet sources.
-  - [DuckFlix Lite](https://github.com/discoduckasaurus/duckflix-lite) - (2★) Android TV. Netflix-like RD interface.
-  - [FireFlix](https://github.com/luckygreen/FireFlix) - (5★) Fire TV. Transform Fire Stick into Netflix with RD+Kodi.
-  - ~~Cyberflix~~ - Android. RD integration. ⚠️ Dead (Nov 2026). [cyberflix.io](https://www.cyberflix.io/) says operations are indefinitely suspended.
-  - ~~[Omni](https://omni-site.pages.dev/)~~ - Apple TV/iOS. Content hub. Infuse+RD. ⚠️ Dead (Nov 2026). Pulled from the App Store; the site's download link returns 404.
+  - [StreamVault](https://github.com/vitobotta/streamvault) - (40★) Self-hosted web app. RD or TorBox with Torrentio, Comet or AIOStreams sources.
+  - [DuckFlix Lite](https://github.com/discoduckasaurus/duckflix-lite) - (2★) Android TV. Netflix-like RD interface. Made for friends and family: it needs a login on the author's server.
+  - ~~CyberFlix TV~~ - Android. RD integration. ⚠️ Dead (Nov 2026). The app's old site, cybercloud.media, is a parked domain.
+  - ~~[Omni](https://omni-site.pages.dev/)~~ - Apple TV/iOS. Content hub. Infuse+RD. ⚠️ Dead (Nov 2026). Pulled from the App Store; the site is offline too.
 </details>
 
 ## Download Managers
-- [pyLoad](https://github.com/pyload/pyload) - (3,905★) Download manager with 100+ host plugins. Multihoster support.
-- [Cyberdrop-DL](https://github.com/Cyberdrop-DL/cyberdrop-dl) - (917★) Bulk downloader for file hosts and galleries. Add an RD token and it also downloads from the 250+ hosts RD supports.
-- [pikpakcli](https://github.com/52funny/pikpakcli) - (261★) Go command-line tool for PikPak: download, upload, share.
-- [BATorrent](https://github.com/BATorrent-app/BATorrent) - (164★) Desktop torrent client (Windows, macOS, Linux) that shows downloads as cover art and plays them while they download. Torrents already cached on RD or TorBox stream from there, with nothing downloaded or seeded.
-- [rdcli](https://github.com/johackim/rdcli) - (152★) Node.js command-line tool (npm): unrestricts hoster links, torrents and magnets through RD and downloads them.
-- [DebridDownloader](https://github.com/CasaVargas/DebridDownloader) - (98★) Free, open-source desktop downloader for RD, TorBox and Premiumize. Resumable multi-connection downloads.
-- [kaput](https://github.com/davidchalifoux/kaput-cli) - (81★) Rust command-line client for put.io: manage files and transfers, download.
-- [TorrentDownloaderRD](https://github.com/ItsYeBoi20/TorrentDownloaderRD) - (65★) RD/AD torrent searcher+downloader. Windows desktop.
+- [pyLoad](https://github.com/pyload/pyload) - (3,928★) Download manager with 100+ host plugins. Multihoster support.
+- [Cyberdrop-DL](https://github.com/Cyberdrop-DL/cyberdrop-dl) - (979★) Bulk downloader for file hosts and galleries. Add an RD token and it also downloads from the 250+ hosts RD supports.
+- [pikpakcli](https://github.com/52funny/pikpakcli) - (270★) Go command-line tool for PikPak: download, upload, share.
+- [BATorrent](https://github.com/BATorrent-app/BATorrent) - (173★) Desktop torrent client (Windows, macOS, Linux) that shows downloads as cover art and plays them while they download. Torrents already cached on RD or TorBox stream from there, with nothing downloaded or seeded.
+- [rdcli](https://github.com/johackim/rdcli) - (155★) Node.js command-line tool (npm): unrestricts hoster links, torrents and magnets through RD and downloads them.
+- [DebridDownloader](https://github.com/CasaVargas/DebridDownloader) - (118★) Free, open-source desktop downloader for RD, TorBox, Premiumize and AllDebrid. Resumable multi-connection downloads.
+- [kaput](https://github.com/davidchalifoux/kaput-cli) - (82★) Rust command-line client for put.io: manage files and transfers, download.
+- [TorrentDownloaderRD](https://github.com/ItsYeBoi20/TorrentDownloaderRD) - (66★) RD/AD torrent searcher+downloader. Windows desktop.
 - [putio-sync](https://github.com/putdotio/putio-sync) - (60★) Official put.io tool that keeps a folder in sync between put.io and your computer. CLI, plus a [desktop app](https://github.com/putdotio/putio-sync-desktop) for macOS and Windows.
-- [OneDL](https://github.com/ellite/OneDL) - (59★) Universal CLI downloader — torrents, hosters, MEGA, HTTP(S). Supports RD, AD, Premiumize, TorBox, DebridLink.
-- [AllDebrid-Watcher](https://github.com/vlacour97/alldebrid-watcher) - (56★) Monitors+downloads AD transfers automatically.
-- [torrent-hound](https://github.com/baddymaster/torrent-hound) - (34★) Terminal torrent search across several trackers; one key sends a result to RD and hands the links to your download tool, another opens it in Seedr.
-- [Ultimate Downloader](https://github.com/xersbtt/ultimate-downloader-colab) - (30★) Google Colab notebook that downloads from Gofile, Pixeldrain, Mega, YouTube, PikPak and others into your Google Drive, named for Plex. RD or TorBox for premium hosts and magnets.
-- [Knightloader](https://github.com/junkerderprovinz/knightloader) - (13★) Self-hosted download manager for hosters, debrid, torrents, Usenet and videos.
+- [OneDL](https://github.com/ellite/OneDL) - (60★) Universal CLI downloader — torrents, hosters, MEGA, HTTP(S). Supports RD, AD, Premiumize, TorBox, DebridLink.
+- [AllDebrid-Watcher](https://github.com/vlacour97/alldebrid-watcher) - (60★) Watches a folder or takes torrents through a qBittorrent-compatible API, then downloads them through AllDebrid.
+- [torrent-hound](https://github.com/baddymaster/torrent-hound) - (35★) Terminal torrent search across several trackers; `rd` sends a result to RD and copies the links, `cs` copies the magnet and opens Seedr.
+- [Ultimate Downloader](https://github.com/xersbtt/ultimate-downloader-colab) - (35★) Google Colab notebook that downloads from Gofile, Pixeldrain, Mega, YouTube, PikPak and others into your Google Drive, named for Plex. RD or TorBox for premium hosts and magnets.
+- [Knightloader](https://github.com/junkerderprovinz/knightloader) - (65★) Self-hosted download manager for hosters, debrid, torrents, Usenet and videos.
 - [ClicknDebrid](https://github.com/XaverLeet/clickndebrid) - (10★) Click'n'Load proxy: catches CNL links from file-host pages, unlocks them through RD and forwards them to pyLoad or JDownloader. Docker.
 - [Mediarr](https://github.com/wjH-3/Mediarr) - (8★) Windows CLI. RD+IMDb+TVMaze+DMM+MPV. Unmaintained since 2024.
 - [Real_Debrid_Toolbox](https://github.com/arlcodes/Real_Debrid_Toolbox) - (7★) Python script: uploads .torrent files, tracks and downloads torrents, unrestricts hoster links, removes duplicates by hash. RD.
-- [LazyDebrid](https://onurhanak.github.io/lazydebrid/) - (5★) Terminal-based interface for managing RD torrents/downloads. Archived.
+- [LazyDebrid](https://onurhanak.github.io/lazydebrid/) - (6★) Terminal-based interface for managing RD torrents/downloads. Archived.
 - [littlejohn](https://github.com/mat-lo/littlejohn) - (1★) Rust terminal app: torrent search, file picker and built-in downloader through RD.
 
 <details>
   <summary>Games and consoles</summary>
 
-  - [Hydra Launcher](https://github.com/hydralauncher/hydra) - (17,602★) Game launcher and catalogue for Windows and Linux. Downloads through its built-in torrent client or through RD, AD, PM or TorBox.
-  - [Fit Launcher](https://github.com/CarrotRub/Fit-Launcher) - (1,398★) Browse, download and install FitGirl repacks (Windows, Linux). Downloads can go through RD or TorBox since v4.0 (Dec 2025).
-  - [Orbit Store](https://github.com/saawant12/orbit-store-ps5) - (1,324★) Download manager for jailbroken PS5s, with a companion app for Mac, Windows and Linux. Can download through TorBox.
-  - [DirectPackageInstaller](https://github.com/marcussacana/DirectPackageInstaller) - (557★) Sends PKG files from direct links to a PS4 or PS5; resolves hoster links through AllDebrid, Real-Debrid or Debrid-Link.
-  - [Project GLD](https://github.com/Y0URD34TH/Project-GLD) - (528★) Windows game library and launcher; community Lua scripts find downloads, and its built-in torrent client can use RD or TorBox.
-  - [Pegasus DL+](https://github.com/pegasus-ps5/pegasus-dl) - (456★) PS5 homebrew: browse catalogs, download and install packages with a controller. Links RD or TorBox from your phone.
-  - [RGSX](https://github.com/RetroGameSets/RGSX) - (437★) ROM downloader for Batocera, Knulli and RetroBat; unlocks 1fichier with its own API, falling back to AD, DL, RD or TorBox.
-  - [Ascendara](https://ascendara.app) - Game library and installer for Windows and Linux that downloads pre-installed games so there is no setup step. Can fetch through TorBox. [Source](https://github.com/Ascendara/ascendara) (321★).
-  - [PS5 Library](https://github.com/deox1111/ps5-library) - (307★) Game library for jailbroken PS5s that downloads, unpacks and installs on the console; AllDebrid, Real-Debrid or TorBox fetch from supported hosts.
-  - [SSPI](https://github.com/Xyhlo/SSPI) - (153★) Package installer for jailbroken PS4s: search, download and extract (multi-part RAR/7z) through RD, TorBox, AD or PM. Builds are closed; the repo is a source overview.
-  - [OpenGameInstaller](https://github.com/Nat3z/OpenGameInstaller) - (122★) Addon-based game installer for Windows with RD, AllDebrid and TorBox support.
-  - [Yamata Launcher](https://github.com/Gr3gorywolf/Yamata-launcher) - (122★) Game launcher for Windows, macOS, Linux and Android (also Batocera and SteamOS) that reads Hydra-compatible download sources; downloads through AD, RD or TorBox.
-  - [romgi](https://github.com/caprado/romgi) - (112★) ROM downloader for Android handhelds (Retroid, Anbernic, AYN); torrent links resolve through RD or TorBox since v1.7 (Aug 2026).
-  - [The Goonies App](https://github.com/GoodmanBCN10/The-Goonies-APP) - (45★) Spanish. Content installer for modded Nintendo Switch consoles; RD as a download engine since v2.1.4 (Jul 2026).
-  - [TorBox Tinfoil Server](https://github.com/TorBox-App/torbox-tinfoil-server) - (39★) Official. Serves your TorBox downloads as a custom Tinfoil shop on a Nintendo Switch. Paid plan, Docker. Last updated May 2025.
-  - [GODsend 360](https://github.com/ghostyshell/GODSend-360) - (29★) Xbox 360 game manager for the Aurora dashboard: a desktop backend fetches games, converts ISOs to GOD and sends them over FTP. RD or TorBox can fetch the torrents first for faster downloads.
+  - [Hydra Launcher](https://github.com/hydralauncher/hydra) - (18,149★) Game launcher and catalogue for Windows and Linux. Downloads through its built-in torrent client or through RD, AD, PM or TorBox.
+  - [Fit Launcher](https://github.com/CarrotRub/Fit-Launcher) - (1,469★) Browse, download and install FitGirl repacks (Windows, or Linux built from source). Downloads can go through RD or TorBox since v4.0 (Dec 2025).
+  - [Orbit Store](https://github.com/saawant12/orbit-store-ps5) - (1,528★) Download manager for jailbroken PS5s, with a companion app for Mac, Windows and Linux. Can download through TorBox. Archived Dec 2026: v1.9.7 is the final release, but the app and catalogue stay online.
+  - [DirectPackageInstaller](https://github.com/marcussacana/DirectPackageInstaller) - (679★) Sends PKG files from direct links to a PS4 or PS5; resolves hoster links through AllDebrid, Real-Debrid or Debrid-Link.
+  - [Project GLD](https://github.com/Y0URD34TH/Project-GLD) - (546★) Windows game library and launcher; community Lua scripts find downloads, and its built-in torrent client can use RD or TorBox.
+  - [Pegasus DL+](https://github.com/pegasus-ps5/pegasus-dl) - (574★) PS5 homebrew: browse catalogs, download and install packages with a controller. Links RD or TorBox from your phone.
+  - [RGSX](https://github.com/RetroGameSets/RGSX) - (470★) ROM downloader for Batocera, Knulli, RetroBat and dArkOS; unlocks 1fichier with its own API, falling back to AD, DL, RD, PM or TorBox.
+  - [Ascendara](https://ascendara.app) - Game library and installer for Windows, macOS and Linux that downloads pre-installed games so there is no setup step. Can fetch through TorBox, and since v12.1 (Nov 2026) RD, AD, PM or Debrid-Link. [Source](https://github.com/Ascendara/ascendara) (371★).
+  - [PS5 Library](https://github.com/deox1111/ps5-library) - (393★) Game library for jailbroken PS5s that downloads, unpacks and installs on the console; AllDebrid, Real-Debrid or TorBox fetch from supported hosts.
+  - [SSPI](https://github.com/Xyhlo/SSPI) - (196★) Package installer for jailbroken PS4s: search and download through RD, TorBox, AD or PM, and extract RAR (multi-part too), ZIP and single-volume 7z. PKG releases are public, but the published source is incomplete.
+  - [OpenGameInstaller](https://github.com/Nat3z/OpenGameInstaller) - (130★) Addon-based game installer for Windows and Linux (Steam Deck) with RD, AllDebrid, Premiumize and TorBox support.
+  - [Yamata Launcher](https://github.com/Gr3gorywolf/Yamata-launcher) - (126★) Game launcher for Windows, macOS, Linux and Android (also Batocera and SteamOS) that reads Hydra-compatible download sources; downloads through AD, RD or TorBox.
+  - [romgi](https://github.com/caprado/romgi) - (139★) ROM downloader for Android handhelds (Retroid, Anbernic, AYN); torrent links resolve through RD or TorBox since v1.7 (Aug 2026).
+  - [The Goonies App](https://github.com/GoodmanBCN10/The-Goonies-APP) - (54★) Spanish, with an English option. Content installer for modded Nintendo Switch consoles; RD as a download engine since v2.1.4 (Jul 2026).
+  - [TorBox Tinfoil Server](https://github.com/TorBox-App/torbox-tinfoil-server) - (41★) Official. Serves your TorBox downloads as a custom Tinfoil shop on a Nintendo Switch. Paid plan, Docker. Last updated May 2025.
+  - [GODsend 360](https://github.com/ghostyshell/GODSend-360) - (34★) Xbox 360 game manager for the Aurora dashboard: a desktop backend fetches games, converts ISOs to GOD and sends them over FTP. RD or TorBox can fetch the torrents first for faster downloads.
 </details>
 
 ## Browser Extensions
